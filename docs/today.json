@@ -1,6 +1,6 @@
 {
-  "day": "2026-11-27",
-  "generated_at": "2026-11-27T12:51:14.719877+00:00",
+  "day": "2026-11-28",
+  "generated_at": "2026-11-28T12:02:24.236443+00:00",
   "theme_labels": {
     "chinois": "Chinois",
     "electronique": "Électronique",
@@ -12,54 +12,54 @@
   },
   "videos": [
     {
-      "channel": "ChinesePod",
-      "duration_s": 945,
-      "id": "ys4a3kOTh7g",
-      "lang": "en",
-      "published_at": "2026-11-27T08:00:18+00:00",
-      "theme": "chinois",
-      "thumb": "https://i.ytimg.com/vi/ys4a3kOTh7g/hqdefault.jpg",
-      "title": "Elementary | Need a Sofa?"
+      "channel": "ScienceEtonnante",
+      "duration_s": 3344,
+      "id": "EWgTHGFVvmI",
+      "lang": "fr",
+      "published_at": "2026-11-27T16:00:02+00:00",
+      "theme": "science",
+      "thumb": "https://i.ytimg.com/vi/EWgTHGFVvmI/hqdefault.jpg",
+      "title": "De quoi seront faites les batteries du futur ? [Le PEPR Batteries]"
+    },
+    {
+      "channel": "Dr Nozman",
+      "duration_s": 1236,
+      "id": "4No86eVjM2E",
+      "lang": "fr",
+      "published_at": "2026-11-27T17:00:01+00:00",
+      "theme": "science",
+      "thumb": "https://i.ytimg.com/vi/4No86eVjM2E/hqdefault.jpg",
+      "title": "Que font nos animaux quand nous mourons ?"
+    },
+    {
+      "channel": "Le Dessous des Cartes - ARTE",
+      "duration_s": 930,
+      "id": "6rUHusLziFw",
+      "lang": "fr",
+      "published_at": "2026-11-27T17:00:34+00:00",
+      "theme": "geopolitique",
+      "thumb": "https://i.ytimg.com/vi/6rUHusLziFw/hqdefault.jpg",
+      "title": "La Chine est-elle devenue incontournable ? | Une leçon de géopolitique | ARTE"
     },
     {
       "channel": "HugoDécrypte - Actus du jour",
-      "duration_s": 716,
-      "id": "7be6WlMfskw",
+      "duration_s": 719,
+      "id": "LmNRjR8cpR0",
       "lang": "fr",
-      "published_at": "2026-11-26T19:00:36+00:00",
+      "published_at": "2026-11-27T19:00:34+00:00",
       "theme": "geopolitique",
-      "thumb": "https://i.ytimg.com/vi/7be6WlMfskw/hqdefault.jpg",
-      "title": "Les images de l’arrestation spectaculaire d’un chef de cartel au Mexique"
+      "thumb": "https://i.ytimg.com/vi/LmNRjR8cpR0/hqdefault.jpg",
+      "title": "On va avoir TRÈS froid."
     },
     {
-      "channel": "EEVblog",
-      "duration_s": 2150,
-      "id": "iMxp-Psls20",
+      "channel": "ChinesePod",
+      "duration_s": 889,
+      "id": "rxMS6awZsIY",
       "lang": "en",
-      "published_at": "2026-11-17T02:22:48+00:00",
-      "theme": "electronique",
-      "thumb": "https://i.ytimg.com/vi/iMxp-Psls20/hqdefault.jpg",
-      "title": "EEVblog 1786 - OWON ADS3500A 500MHz Oscilloscope TEARDOWN"
-    },
-    {
-      "channel": "3Blue1Brown",
-      "duration_s": 2245,
-      "id": "qbsb9DpdZ6s",
-      "lang": "en",
-      "published_at": "2026-11-17T16:43:16+00:00",
-      "theme": "science",
-      "thumb": "https://i.ytimg.com/vi/qbsb9DpdZ6s/hqdefault.jpg",
-      "title": "This algorithm changed how I think about compression | Compression & Intelligence, part 3"
-    },
-    {
-      "channel": "e-penser 2.0",
-      "duration_s": 2493,
-      "id": "dEMlGqBI5nk",
-      "lang": "fr",
-      "published_at": "2026-11-16T17:00:19+00:00",
-      "theme": "science",
-      "thumb": "https://i.ytimg.com/vi/dEMlGqBI5nk/hqdefault.jpg",
-      "title": "Comment on fabrique des OGM"
+      "published_at": "2026-11-27T08:00:11+00:00",
+      "theme": "chinois",
+      "thumb": "https://i.ytimg.com/vi/rxMS6awZsIY/hqdefault.jpg",
+      "title": "Upper-intermediate | Harrassment on the Subway"
     }
   ],
   "warnings": []
