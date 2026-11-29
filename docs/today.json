@@ -1,6 +1,6 @@
 {
-  "day": "2026-11-28",
-  "generated_at": "2026-11-28T12:02:24.236443+00:00",
+  "day": "2026-11-29",
+  "generated_at": "2026-11-29T12:16:12.889956+00:00",
   "theme_labels": {
     "chinois": "Chinois",
     "electronique": "Électronique",
@@ -12,54 +12,54 @@
   },
   "videos": [
     {
-      "channel": "ScienceEtonnante",
-      "duration_s": 3344,
-      "id": "EWgTHGFVvmI",
-      "lang": "fr",
-      "published_at": "2026-11-27T16:00:02+00:00",
-      "theme": "science",
-      "thumb": "https://i.ytimg.com/vi/EWgTHGFVvmI/hqdefault.jpg",
-      "title": "De quoi seront faites les batteries du futur ? [Le PEPR Batteries]"
-    },
-    {
-      "channel": "Dr Nozman",
-      "duration_s": 1236,
-      "id": "4No86eVjM2E",
-      "lang": "fr",
-      "published_at": "2026-11-27T17:00:01+00:00",
-      "theme": "science",
-      "thumb": "https://i.ytimg.com/vi/4No86eVjM2E/hqdefault.jpg",
-      "title": "Que font nos animaux quand nous mourons ?"
-    },
-    {
-      "channel": "Le Dessous des Cartes - ARTE",
-      "duration_s": 930,
-      "id": "6rUHusLziFw",
-      "lang": "fr",
-      "published_at": "2026-11-27T17:00:34+00:00",
-      "theme": "geopolitique",
-      "thumb": "https://i.ytimg.com/vi/6rUHusLziFw/hqdefault.jpg",
-      "title": "La Chine est-elle devenue incontournable ? | Une leçon de géopolitique | ARTE"
+      "channel": "EEVblog",
+      "duration_s": 1467,
+      "id": "EQwfvJbd6uM",
+      "lang": "en",
+      "published_at": "2026-11-28T19:46:22+00:00",
+      "theme": "electronique",
+      "thumb": "https://i.ytimg.com/vi/EQwfvJbd6uM/hqdefault.jpg",
+      "title": "EEVblog 1788 - AI put in a PCB Spark Gap, will it work?"
     },
     {
       "channel": "HugoDécrypte - Actus du jour",
-      "duration_s": 719,
-      "id": "LmNRjR8cpR0",
+      "duration_s": 659,
+      "id": "n1ZRoGqi-l0",
       "lang": "fr",
-      "published_at": "2026-11-27T19:00:34+00:00",
+      "published_at": "2026-11-28T19:12:32+00:00",
       "theme": "geopolitique",
-      "thumb": "https://i.ytimg.com/vi/LmNRjR8cpR0/hqdefault.jpg",
-      "title": "On va avoir TRÈS froid."
+      "thumb": "https://i.ytimg.com/vi/n1ZRoGqi-l0/hqdefault.jpg",
+      "title": "La France entre en récession, les conséquences sont immenses"
+    },
+    {
+      "channel": "Le Dessous des Cartes - ARTE",
+      "duration_s": 762,
+      "id": "1yhnffxQKWE",
+      "lang": "fr",
+      "published_at": "2026-11-28T11:00:03+00:00",
+      "theme": "geopolitique",
+      "thumb": "https://i.ytimg.com/vi/1yhnffxQKWE/hqdefault.jpg",
+      "title": "Extrême droite : une tendance européenne | Le Dessous des cartes  - ARTE"
     },
     {
       "channel": "ChinesePod",
-      "duration_s": 889,
-      "id": "rxMS6awZsIY",
+      "duration_s": 765,
+      "id": "4Neg47X2o5A",
       "lang": "en",
-      "published_at": "2026-11-27T08:00:11+00:00",
+      "published_at": "2026-11-16T09:39:10+00:00",
       "theme": "chinois",
-      "thumb": "https://i.ytimg.com/vi/rxMS6awZsIY/hqdefault.jpg",
-      "title": "Upper-intermediate | Harrassment on the Subway"
+      "thumb": "https://i.ytimg.com/vi/4Neg47X2o5A/hqdefault.jpg",
+      "title": "Elementary | Japan Trip Itinerary"
+    },
+    {
+      "channel": "Mark Rober",
+      "duration_s": 1503,
+      "id": "cmGMlzXlbUQ",
+      "lang": "en",
+      "published_at": "2026-11-27T14:00:02+00:00",
+      "theme": "maker",
+      "thumb": "https://i.ytimg.com/vi/cmGMlzXlbUQ/hqdefault.jpg",
+      "title": "I Caught Lightning in a Bottle"
     }
   ],
   "warnings": []
