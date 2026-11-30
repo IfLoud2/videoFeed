@@ -1,6 +1,6 @@
 {
-  "day": "2026-11-29",
-  "generated_at": "2026-11-29T12:16:12.889956+00:00",
+  "day": "2026-11-30",
+  "generated_at": "2026-11-30T14:04:41.162331+00:00",
   "theme_labels": {
     "chinois": "Chinois",
     "electronique": "Électronique",
@@ -12,54 +12,54 @@
   },
   "videos": [
     {
-      "channel": "EEVblog",
-      "duration_s": 1467,
-      "id": "EQwfvJbd6uM",
+      "channel": "Ben Eater",
+      "duration_s": 1906,
+      "id": "F2gim4tZcs4",
       "lang": "en",
-      "published_at": "2026-11-28T19:46:22+00:00",
+      "published_at": "2026-11-28T16:00:38+00:00",
       "theme": "electronique",
-      "thumb": "https://i.ytimg.com/vi/EQwfvJbd6uM/hqdefault.jpg",
-      "title": "EEVblog 1788 - AI put in a PCB Spark Gap, will it work?"
+      "thumb": "https://i.ytimg.com/vi/F2gim4tZcs4/hqdefault.jpg",
+      "title": "Building the hours for my digital clock"
     },
     {
-      "channel": "HugoDécrypte - Actus du jour",
-      "duration_s": 659,
-      "id": "n1ZRoGqi-l0",
-      "lang": "fr",
-      "published_at": "2026-11-28T19:12:32+00:00",
-      "theme": "geopolitique",
-      "thumb": "https://i.ytimg.com/vi/n1ZRoGqi-l0/hqdefault.jpg",
-      "title": "La France entre en récession, les conséquences sont immenses"
-    },
-    {
-      "channel": "Le Dessous des Cartes - ARTE",
-      "duration_s": 762,
-      "id": "1yhnffxQKWE",
-      "lang": "fr",
-      "published_at": "2026-11-28T11:00:03+00:00",
-      "theme": "geopolitique",
-      "thumb": "https://i.ytimg.com/vi/1yhnffxQKWE/hqdefault.jpg",
-      "title": "Extrême droite : une tendance européenne | Le Dessous des cartes  - ARTE"
+      "channel": "EEVblog",
+      "duration_s": 2356,
+      "id": "2tUC0DuPjaM",
+      "lang": "en",
+      "published_at": "2026-11-03T02:40:56+00:00",
+      "theme": "electronique",
+      "thumb": "https://i.ytimg.com/vi/2tUC0DuPjaM/hqdefault.jpg",
+      "title": "EEVblog 1784 - Claude Code Reverse Engineer 121GW Firmware SUCCESS!"
     },
     {
       "channel": "ChinesePod",
-      "duration_s": 765,
-      "id": "4Neg47X2o5A",
+      "duration_s": 856,
+      "id": "boieQ2Yp2Ec",
       "lang": "en",
-      "published_at": "2026-11-16T09:39:10+00:00",
+      "published_at": "2026-11-18T08:00:29+00:00",
       "theme": "chinois",
-      "thumb": "https://i.ytimg.com/vi/4Neg47X2o5A/hqdefault.jpg",
-      "title": "Elementary | Japan Trip Itinerary"
+      "thumb": "https://i.ytimg.com/vi/boieQ2Yp2Ec/hqdefault.jpg",
+      "title": "Upper-intermediate | Africa's Great Rivers"
     },
     {
-      "channel": "Mark Rober",
-      "duration_s": 1503,
-      "id": "cmGMlzXlbUQ",
+      "channel": "Le Dessous des Cartes - ARTE",
+      "duration_s": 766,
+      "id": "d14JAcPC9KE",
+      "lang": "fr",
+      "published_at": "2026-11-14T11:00:40+00:00",
+      "theme": "geopolitique",
+      "thumb": "https://i.ytimg.com/vi/d14JAcPC9KE/hqdefault.jpg",
+      "title": "États baltes : se tenir prêts - Estonie (3/3) | Le dessous des cartes - ARTE"
+    },
+    {
+      "channel": "Computerphile",
+      "duration_s": 586,
+      "id": "BHOw09O3ZsI",
       "lang": "en",
-      "published_at": "2026-11-27T14:00:02+00:00",
-      "theme": "maker",
-      "thumb": "https://i.ytimg.com/vi/cmGMlzXlbUQ/hqdefault.jpg",
-      "title": "I Caught Lightning in a Bottle"
+      "published_at": "2026-11-12T14:59:29+00:00",
+      "theme": "ia",
+      "thumb": "https://i.ytimg.com/vi/BHOw09O3ZsI/hqdefault.jpg",
+      "title": "Atomic Operations - Computerphile"
     }
   ],
   "warnings": []
