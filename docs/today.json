@@ -1,6 +1,6 @@
 {
-  "day": "2026-11-30",
-  "generated_at": "2026-11-30T14:04:41.162331+00:00",
+  "day": "2026-12-01",
+  "generated_at": "2026-12-01T21:39:57.124349+00:00",
   "theme_labels": {
     "chinois": "Chinois",
     "electronique": "Électronique",
@@ -12,54 +12,54 @@
   },
   "videos": [
     {
-      "channel": "Ben Eater",
-      "duration_s": 1906,
-      "id": "F2gim4tZcs4",
-      "lang": "en",
-      "published_at": "2026-11-28T16:00:38+00:00",
-      "theme": "electronique",
-      "thumb": "https://i.ytimg.com/vi/F2gim4tZcs4/hqdefault.jpg",
-      "title": "Building the hours for my digital clock"
-    },
-    {
-      "channel": "EEVblog",
-      "duration_s": 2356,
-      "id": "2tUC0DuPjaM",
-      "lang": "en",
-      "published_at": "2026-11-03T02:40:56+00:00",
-      "theme": "electronique",
-      "thumb": "https://i.ytimg.com/vi/2tUC0DuPjaM/hqdefault.jpg",
-      "title": "EEVblog 1784 - Claude Code Reverse Engineer 121GW Firmware SUCCESS!"
-    },
-    {
-      "channel": "ChinesePod",
-      "duration_s": 856,
-      "id": "boieQ2Yp2Ec",
-      "lang": "en",
-      "published_at": "2026-11-18T08:00:29+00:00",
-      "theme": "chinois",
-      "thumb": "https://i.ytimg.com/vi/boieQ2Yp2Ec/hqdefault.jpg",
-      "title": "Upper-intermediate | Africa's Great Rivers"
-    },
-    {
-      "channel": "Le Dessous des Cartes - ARTE",
-      "duration_s": 766,
-      "id": "d14JAcPC9KE",
+      "channel": "HugoDécrypte - Actus du jour",
+      "duration_s": 886,
+      "id": "R6v04ZIC7t8",
       "lang": "fr",
-      "published_at": "2026-11-14T11:00:40+00:00",
+      "published_at": "2026-12-01T19:00:20+00:00",
       "theme": "geopolitique",
-      "thumb": "https://i.ytimg.com/vi/d14JAcPC9KE/hqdefault.jpg",
-      "title": "États baltes : se tenir prêts - Estonie (3/3) | Le dessous des cartes - ARTE"
+      "thumb": "https://i.ytimg.com/vi/R6v04ZIC7t8/hqdefault.jpg",
+      "title": "L’alliance change tout pour Jean-Luc Mélenchon ?"
+    },
+    {
+      "channel": "Wendover Productions",
+      "duration_s": 1478,
+      "id": "uyCqyj-MDNg",
+      "lang": "en",
+      "published_at": "2026-12-01T17:43:19+00:00",
+      "theme": "geopolitique",
+      "thumb": "https://i.ytimg.com/vi/uyCqyj-MDNg/hqdefault.jpg",
+      "title": "The Decay of the National Park Service"
+    },
+    {
+      "channel": "Technology Connections",
+      "duration_s": 1398,
+      "id": "0r6DrlY6Yqw",
+      "lang": "en",
+      "published_at": "2026-11-30T18:56:40+00:00",
+      "theme": "ingenierie",
+      "thumb": "https://i.ytimg.com/vi/0r6DrlY6Yqw/hqdefault.jpg",
+      "title": "Dot matrix printers could print in full color. Sort of."
+    },
+    {
+      "channel": "Practical Engineering",
+      "duration_s": 1059,
+      "id": "AbNJtcEoqL8",
+      "lang": "en",
+      "published_at": "2026-12-01T14:00:09+00:00",
+      "theme": "ingenierie",
+      "thumb": "https://i.ytimg.com/vi/AbNJtcEoqL8/hqdefault.jpg",
+      "title": "Runaway Truck Ramps Are Weird"
     },
     {
       "channel": "Computerphile",
-      "duration_s": 586,
-      "id": "BHOw09O3ZsI",
+      "duration_s": 671,
+      "id": "1rQEGKjcVEM",
       "lang": "en",
-      "published_at": "2026-11-12T14:59:29+00:00",
+      "published_at": "2026-12-01T16:37:34+00:00",
       "theme": "ia",
-      "thumb": "https://i.ytimg.com/vi/BHOw09O3ZsI/hqdefault.jpg",
-      "title": "Atomic Operations - Computerphile"
+      "thumb": "https://i.ytimg.com/vi/1rQEGKjcVEM/hqdefault.jpg",
+      "title": "Is Bank Encryption Broken? - Computerphile"
     }
   ],
   "warnings": []
