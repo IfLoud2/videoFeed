@@ -1,6 +1,6 @@
 {
-  "day": "2026-12-01",
-  "generated_at": "2026-12-01T21:39:57.124349+00:00",
+  "day": "2026-12-03",
+  "generated_at": "2026-12-03T02:46:39.448173+00:00",
   "theme_labels": {
     "chinois": "Chinois",
     "electronique": "Électronique",
@@ -12,54 +12,54 @@
   },
   "videos": [
     {
+      "channel": "ChinesePod",
+      "duration_s": 853,
+      "id": "C_MJ90gLsyA",
+      "lang": "en",
+      "published_at": "2026-12-02T08:00:00+00:00",
+      "theme": "chinois",
+      "thumb": "https://i.ytimg.com/vi/C_MJ90gLsyA/hqdefault.jpg",
+      "title": "Elementary | The New Intern"
+    },
+    {
+      "channel": "Kurzgesagt – In a Nutshell",
+      "duration_s": 840,
+      "id": "or7HNFrK3Lg",
+      "lang": "en",
+      "published_at": "2026-12-01T15:11:25+00:00",
+      "theme": "science",
+      "thumb": "https://i.ytimg.com/vi/or7HNFrK3Lg/hqdefault.jpg",
+      "title": "Something Is Very Wrong Inside Neptune"
+    },
+    {
+      "channel": "Applied Science",
+      "duration_s": 1604,
+      "id": "wWyB3UKfO0c",
+      "lang": "en",
+      "published_at": "2026-12-02T04:54:20+00:00",
+      "theme": "electronique",
+      "thumb": "https://i.ytimg.com/vi/wWyB3UKfO0c/hqdefault.jpg",
+      "title": "Easily understand two-photon microscopy with this unique \"mesoscope\""
+    },
+    {
       "channel": "HugoDécrypte - Actus du jour",
-      "duration_s": 886,
-      "id": "R6v04ZIC7t8",
+      "duration_s": 718,
+      "id": "gX55KwW8glE",
       "lang": "fr",
-      "published_at": "2026-12-01T19:00:20+00:00",
+      "published_at": "2026-11-30T19:00:21+00:00",
       "theme": "geopolitique",
-      "thumb": "https://i.ytimg.com/vi/R6v04ZIC7t8/hqdefault.jpg",
-      "title": "L’alliance change tout pour Jean-Luc Mélenchon ?"
+      "thumb": "https://i.ytimg.com/vi/gX55KwW8glE/hqdefault.jpg",
+      "title": "On y est : tout ce qui change le 1er décembre"
     },
     {
-      "channel": "Wendover Productions",
-      "duration_s": 1478,
-      "id": "uyCqyj-MDNg",
-      "lang": "en",
-      "published_at": "2026-12-01T17:43:19+00:00",
-      "theme": "geopolitique",
-      "thumb": "https://i.ytimg.com/vi/uyCqyj-MDNg/hqdefault.jpg",
-      "title": "The Decay of the National Park Service"
-    },
-    {
-      "channel": "Technology Connections",
-      "duration_s": 1398,
-      "id": "0r6DrlY6Yqw",
-      "lang": "en",
-      "published_at": "2026-11-30T18:56:40+00:00",
-      "theme": "ingenierie",
-      "thumb": "https://i.ytimg.com/vi/0r6DrlY6Yqw/hqdefault.jpg",
-      "title": "Dot matrix printers could print in full color. Sort of."
-    },
-    {
-      "channel": "Practical Engineering",
-      "duration_s": 1059,
-      "id": "AbNJtcEoqL8",
-      "lang": "en",
-      "published_at": "2026-12-01T14:00:09+00:00",
-      "theme": "ingenierie",
-      "thumb": "https://i.ytimg.com/vi/AbNJtcEoqL8/hqdefault.jpg",
-      "title": "Runaway Truck Ramps Are Weird"
-    },
-    {
-      "channel": "Computerphile",
-      "duration_s": 671,
-      "id": "1rQEGKjcVEM",
-      "lang": "en",
-      "published_at": "2026-12-01T16:37:34+00:00",
-      "theme": "ia",
-      "thumb": "https://i.ytimg.com/vi/1rQEGKjcVEM/hqdefault.jpg",
-      "title": "Is Bank Encryption Broken? - Computerphile"
+      "channel": "e-penser 2.0",
+      "duration_s": 2148,
+      "id": "w7w705_Tf4o",
+      "lang": "fr",
+      "published_at": "2026-11-30T17:00:06+00:00",
+      "theme": "science",
+      "thumb": "https://i.ytimg.com/vi/w7w705_Tf4o/hqdefault.jpg",
+      "title": "Vitamines = La différence entre vivre et mourir (et on ne les produit pas)"
     }
   ],
   "warnings": []
