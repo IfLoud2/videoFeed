@@ -1,6 +1,6 @@
 {
-  "day": "2026-12-03",
-  "generated_at": "2026-12-03T02:46:39.448173+00:00",
+  "day": "2026-12-04",
+  "generated_at": "2026-12-04T04:37:35.215817+00:00",
   "theme_labels": {
     "chinois": "Chinois",
     "electronique": "Électronique",
@@ -12,54 +12,54 @@
   },
   "videos": [
     {
+      "channel": "Computerphile",
+      "duration_s": 686,
+      "id": "2xupbb_ULxg",
+      "lang": "en",
+      "published_at": "2026-12-03T13:09:31+00:00",
+      "theme": "ia",
+      "thumb": "https://i.ytimg.com/vi/2xupbb_ULxg/hqdefault.jpg",
+      "title": "Can We Trust an AI Proof of the Riemann Hypothesis? - Computerphile"
+    },
+    {
       "channel": "ChinesePod",
-      "duration_s": 853,
-      "id": "C_MJ90gLsyA",
+      "duration_s": 963,
+      "id": "A7H-pgMxDq8",
       "lang": "en",
-      "published_at": "2026-12-02T08:00:00+00:00",
+      "published_at": "2026-12-02T08:00:09+00:00",
       "theme": "chinois",
-      "thumb": "https://i.ytimg.com/vi/C_MJ90gLsyA/hqdefault.jpg",
-      "title": "Elementary | The New Intern"
+      "thumb": "https://i.ytimg.com/vi/A7H-pgMxDq8/hqdefault.jpg",
+      "title": "Upper-intermediate | Caught Cheating"
     },
     {
-      "channel": "Kurzgesagt – In a Nutshell",
-      "duration_s": 840,
-      "id": "or7HNFrK3Lg",
+      "channel": "CaspianReport",
+      "duration_s": 960,
+      "id": "ce3FYcu8sgk",
       "lang": "en",
-      "published_at": "2026-12-01T15:11:25+00:00",
-      "theme": "science",
-      "thumb": "https://i.ytimg.com/vi/or7HNFrK3Lg/hqdefault.jpg",
-      "title": "Something Is Very Wrong Inside Neptune"
-    },
-    {
-      "channel": "Applied Science",
-      "duration_s": 1604,
-      "id": "wWyB3UKfO0c",
-      "lang": "en",
-      "published_at": "2026-12-02T04:54:20+00:00",
-      "theme": "electronique",
-      "thumb": "https://i.ytimg.com/vi/wWyB3UKfO0c/hqdefault.jpg",
-      "title": "Easily understand two-photon microscopy with this unique \"mesoscope\""
+      "published_at": "2026-11-30T15:40:03+00:00",
+      "theme": "geopolitique",
+      "thumb": "https://i.ytimg.com/vi/ce3FYcu8sgk/hqdefault.jpg",
+      "title": "Why no one can fix France"
     },
     {
       "channel": "HugoDécrypte - Actus du jour",
-      "duration_s": 718,
-      "id": "gX55KwW8glE",
+      "duration_s": 703,
+      "id": "4YVbVvsuOJA",
       "lang": "fr",
-      "published_at": "2026-11-30T19:00:21+00:00",
+      "published_at": "2026-12-02T19:00:34+00:00",
       "theme": "geopolitique",
-      "thumb": "https://i.ytimg.com/vi/gX55KwW8glE/hqdefault.jpg",
-      "title": "On y est : tout ce qui change le 1er décembre"
+      "thumb": "https://i.ytimg.com/vi/4YVbVvsuOJA/hqdefault.jpg",
+      "title": "Kim Jong-un rejoint la Chine, les conséquences sont immenses"
     },
     {
-      "channel": "e-penser 2.0",
-      "duration_s": 2148,
-      "id": "w7w705_Tf4o",
-      "lang": "fr",
-      "published_at": "2026-11-30T17:00:06+00:00",
-      "theme": "science",
-      "thumb": "https://i.ytimg.com/vi/w7w705_Tf4o/hqdefault.jpg",
-      "title": "Vitamines = La différence entre vivre et mourir (et on ne les produit pas)"
+      "channel": "Two Minute Papers",
+      "duration_s": 554,
+      "id": "rQktQuQajV0",
+      "lang": "en",
+      "published_at": "2026-12-03T09:52:34+00:00",
+      "theme": "ia",
+      "thumb": "https://i.ytimg.com/vi/rQktQuQajV0/hqdefault.jpg",
+      "title": "Claude’s New Discovery Is Not What You Think"
     }
   ],
   "warnings": []
