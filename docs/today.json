@@ -1,6 +1,6 @@
 {
-  "day": "2026-12-05",
-  "generated_at": "2026-12-05T12:19:31.468875+00:00",
+  "day": "2026-12-06",
+  "generated_at": "2026-12-06T12:17:18.310671+00:00",
   "theme_labels": {
     "chinois": "Chinois",
     "electronique": "Électronique",
@@ -13,53 +13,53 @@
   "videos": [
     {
       "channel": "ChinesePod",
-      "duration_s": 873,
-      "id": "Oo6NEqfHcAE",
+      "duration_s": 991,
+      "id": "BhVBHHd4IKs",
       "lang": "en",
-      "published_at": "2026-12-04T08:00:30+00:00",
+      "published_at": "2026-12-04T08:00:13+00:00",
       "theme": "chinois",
-      "thumb": "https://i.ytimg.com/vi/Oo6NEqfHcAE/hqdefault.jpg",
-      "title": "Intermediate | Shopping for the Husband"
-    },
-    {
-      "channel": "Le Dessous des Cartes - ARTE",
-      "duration_s": 911,
-      "id": "DLtAG6P6o5A",
-      "lang": "fr",
-      "published_at": "2026-12-04T17:00:23+00:00",
-      "theme": "geopolitique",
-      "thumb": "https://i.ytimg.com/vi/DLtAG6P6o5A/hqdefault.jpg",
-      "title": "Élections en Espagne : un signal pour toute l'Europe ? | Une leçon de géopolitique | ARTE"
+      "thumb": "https://i.ytimg.com/vi/BhVBHHd4IKs/hqdefault.jpg",
+      "title": "Elementary | Handling Rambunctious Children"
     },
     {
       "channel": "HugoDécrypte - Actus du jour",
-      "duration_s": 855,
-      "id": "8dlydEwIGEo",
+      "duration_s": 572,
+      "id": "UgR9ag80yZc",
       "lang": "fr",
-      "published_at": "2026-12-04T19:05:12+00:00",
+      "published_at": "2026-12-05T19:00:27+00:00",
       "theme": "geopolitique",
-      "thumb": "https://i.ytimg.com/vi/8dlydEwIGEo/hqdefault.jpg",
-      "title": "Nos données en danger : l’IA vient de franchir un cap"
+      "thumb": "https://i.ytimg.com/vi/UgR9ag80yZc/hqdefault.jpg",
+      "title": "Il vient de vivre le Truman Show. Littéralement."
     },
     {
-      "channel": "Dr Nozman",
-      "duration_s": 1333,
-      "id": "5cT_0Pc1ZuY",
-      "lang": "fr",
-      "published_at": "2026-11-13T17:00:01+00:00",
-      "theme": "science",
-      "thumb": "https://i.ytimg.com/vi/5cT_0Pc1ZuY/hqdefault.jpg",
-      "title": "Le jeu le plus complexe de l'humanité !"
-    },
-    {
-      "channel": "Kurzgesagt – In a Nutshell",
-      "duration_s": 840,
-      "id": "fEjvSbI_PT4",
+      "channel": "ElectroBOOM",
+      "duration_s": 917,
+      "id": "-V_CUW6mZTQ",
       "lang": "en",
-      "published_at": "2026-11-10T15:00:01+00:00",
-      "theme": "science",
-      "thumb": "https://i.ytimg.com/vi/fEjvSbI_PT4/hqdefault.jpg",
-      "title": "Dying Is Complicated"
+      "published_at": "2026-12-05T16:00:18+00:00",
+      "theme": "electronique",
+      "thumb": "https://i.ytimg.com/vi/-V_CUW6mZTQ/hqdefault.jpg",
+      "title": "Indian Tutors are on a Different Level? (LATITY-019)"
+    },
+    {
+      "channel": "Real Engineering",
+      "duration_s": 1437,
+      "id": "_wpj-7r_Exs",
+      "lang": "en",
+      "published_at": "2026-12-05T16:00:06+00:00",
+      "theme": "ingenierie",
+      "thumb": "https://i.ytimg.com/vi/_wpj-7r_Exs/hqdefault.jpg",
+      "title": "A New Way to Achieve Nuclear Fusion: Pacific Fusion"
+    },
+    {
+      "channel": "Le Dessous des Cartes - ARTE",
+      "duration_s": 744,
+      "id": "qgFqg2EDivg",
+      "lang": "fr",
+      "published_at": "2026-12-05T11:00:16+00:00",
+      "theme": "geopolitique",
+      "thumb": "https://i.ytimg.com/vi/qgFqg2EDivg/hqdefault.jpg",
+      "title": "Pakistan : une puissance montante | Le dessous des cartes - ARTE"
     }
   ],
   "warnings": []
