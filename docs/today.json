@@ -1,6 +1,6 @@
 {
-  "day": "2026-12-06",
-  "generated_at": "2026-12-06T12:17:18.310671+00:00",
+  "day": "2026-12-07",
+  "generated_at": "2026-12-07T13:54:39.923831+00:00",
   "theme_labels": {
     "chinois": "Chinois",
     "electronique": "Électronique",
@@ -12,54 +12,54 @@
   },
   "videos": [
     {
-      "channel": "ChinesePod",
-      "duration_s": 991,
-      "id": "BhVBHHd4IKs",
+      "channel": "GreatScott!",
+      "duration_s": 710,
+      "id": "VDpcs_HGvsM",
       "lang": "en",
-      "published_at": "2026-12-04T08:00:13+00:00",
-      "theme": "chinois",
-      "thumb": "https://i.ytimg.com/vi/BhVBHHd4IKs/hqdefault.jpg",
-      "title": "Elementary | Handling Rambunctious Children"
-    },
-    {
-      "channel": "HugoDécrypte - Actus du jour",
-      "duration_s": 572,
-      "id": "UgR9ag80yZc",
-      "lang": "fr",
-      "published_at": "2026-12-05T19:00:27+00:00",
-      "theme": "geopolitique",
-      "thumb": "https://i.ytimg.com/vi/UgR9ag80yZc/hqdefault.jpg",
-      "title": "Il vient de vivre le Truman Show. Littéralement."
-    },
-    {
-      "channel": "ElectroBOOM",
-      "duration_s": 917,
-      "id": "-V_CUW6mZTQ",
-      "lang": "en",
-      "published_at": "2026-12-05T16:00:18+00:00",
+      "published_at": "2026-12-06T15:52:01+00:00",
       "theme": "electronique",
-      "thumb": "https://i.ytimg.com/vi/-V_CUW6mZTQ/hqdefault.jpg",
-      "title": "Indian Tutors are on a Different Level? (LATITY-019)"
+      "thumb": "https://i.ytimg.com/vi/VDpcs_HGvsM/hqdefault.jpg",
+      "title": "You can Now Print PCBs at Home! (And They're Actually Good)"
     },
     {
-      "channel": "Real Engineering",
-      "duration_s": 1437,
-      "id": "_wpj-7r_Exs",
+      "channel": "ChinesePod",
+      "duration_s": 952,
+      "id": "BA5Zz9u7aMw",
       "lang": "en",
-      "published_at": "2026-12-05T16:00:06+00:00",
-      "theme": "ingenierie",
-      "thumb": "https://i.ytimg.com/vi/_wpj-7r_Exs/hqdefault.jpg",
-      "title": "A New Way to Achieve Nuclear Fusion: Pacific Fusion"
+      "published_at": "2026-12-07T08:00:00+00:00",
+      "theme": "chinois",
+      "thumb": "https://i.ytimg.com/vi/BA5Zz9u7aMw/hqdefault.jpg",
+      "title": "Elementary | The Last Person to Leave the Office"
+    },
+    {
+      "channel": "Johnny Harris",
+      "duration_s": 2437,
+      "id": "i92uBelzEZc",
+      "lang": "en",
+      "published_at": "2026-12-05T13:00:05+00:00",
+      "theme": "geopolitique",
+      "thumb": "https://i.ytimg.com/vi/i92uBelzEZc/hqdefault.jpg",
+      "title": "The REAL reason the ocean is rising"
     },
     {
       "channel": "Le Dessous des Cartes - ARTE",
-      "duration_s": 744,
-      "id": "qgFqg2EDivg",
+      "duration_s": 5262,
+      "id": "ucYcnBc3sqE",
       "lang": "fr",
-      "published_at": "2026-12-05T11:00:16+00:00",
+      "published_at": "2026-12-04T11:00:38+00:00",
       "theme": "geopolitique",
-      "thumb": "https://i.ytimg.com/vi/qgFqg2EDivg/hqdefault.jpg",
-      "title": "Pakistan : une puissance montante | Le dessous des cartes - ARTE"
+      "thumb": "https://i.ytimg.com/vi/ucYcnBc3sqE/hqdefault.jpg",
+      "title": "Révisez l'actualité avec nous ! | L'Académie du Dessous des cartes | ARTE"
+    },
+    {
+      "channel": "EEVblog",
+      "duration_s": 2919,
+      "id": "OIfvUEGezpQ",
+      "lang": "en",
+      "published_at": "2026-11-09T01:33:11+00:00",
+      "theme": "electronique",
+      "thumb": "https://i.ytimg.com/vi/OIfvUEGezpQ/hqdefault.jpg",
+      "title": "EEVblog 1785 - Mailbag"
     }
   ],
   "warnings": []
