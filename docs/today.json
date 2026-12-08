@@ -1,6 +1,6 @@
 {
-  "day": "2026-12-07",
-  "generated_at": "2026-12-07T13:54:39.923831+00:00",
+  "day": "2026-12-08",
+  "generated_at": "2026-12-08T14:42:49.457932+00:00",
   "theme_labels": {
     "chinois": "Chinois",
     "electronique": "Électronique",
@@ -12,54 +12,54 @@
   },
   "videos": [
     {
-      "channel": "GreatScott!",
-      "duration_s": 710,
-      "id": "VDpcs_HGvsM",
+      "channel": "HugoDécrypte - Actus du jour",
+      "duration_s": 771,
+      "id": "hM4ZD4CEvCU",
+      "lang": "fr",
+      "published_at": "2026-12-07T19:00:20+00:00",
+      "theme": "geopolitique",
+      "thumb": "https://i.ytimg.com/vi/hM4ZD4CEvCU/hqdefault.jpg",
+      "title": "Le gouvernement vient de faire des nouvelles annonces"
+    },
+    {
+      "channel": "RealLifeLore",
+      "duration_s": 2117,
+      "id": "Wt1upLNFeDg",
       "lang": "en",
-      "published_at": "2026-12-06T15:52:01+00:00",
-      "theme": "electronique",
-      "thumb": "https://i.ytimg.com/vi/VDpcs_HGvsM/hqdefault.jpg",
-      "title": "You can Now Print PCBs at Home! (And They're Actually Good)"
+      "published_at": "2026-12-05T17:58:21+00:00",
+      "theme": "geopolitique",
+      "thumb": "https://i.ytimg.com/vi/Wt1upLNFeDg/hqdefault.jpg",
+      "title": "The El Salvador-Haiti Situation is INSANE"
     },
     {
       "channel": "ChinesePod",
-      "duration_s": 952,
-      "id": "BA5Zz9u7aMw",
+      "duration_s": 856,
+      "id": "NvKPCNahZqA",
       "lang": "en",
-      "published_at": "2026-12-07T08:00:00+00:00",
+      "published_at": "2026-12-07T08:00:24+00:00",
       "theme": "chinois",
-      "thumb": "https://i.ytimg.com/vi/BA5Zz9u7aMw/hqdefault.jpg",
-      "title": "Elementary | The Last Person to Leave the Office"
+      "thumb": "https://i.ytimg.com/vi/NvKPCNahZqA/hqdefault.jpg",
+      "title": "Upper-intermediate | College Kid Expenses"
     },
     {
-      "channel": "Johnny Harris",
-      "duration_s": 2437,
-      "id": "i92uBelzEZc",
-      "lang": "en",
-      "published_at": "2026-12-05T13:00:05+00:00",
-      "theme": "geopolitique",
-      "thumb": "https://i.ytimg.com/vi/i92uBelzEZc/hqdefault.jpg",
-      "title": "The REAL reason the ocean is rising"
-    },
-    {
-      "channel": "Le Dessous des Cartes - ARTE",
-      "duration_s": 5262,
-      "id": "ucYcnBc3sqE",
+      "channel": "e-penser 2.0",
+      "duration_s": 2360,
+      "id": "d3uYjWvTrgY",
       "lang": "fr",
-      "published_at": "2026-12-04T11:00:38+00:00",
-      "theme": "geopolitique",
-      "thumb": "https://i.ytimg.com/vi/ucYcnBc3sqE/hqdefault.jpg",
-      "title": "Révisez l'actualité avec nous ! | L'Académie du Dessous des cartes | ARTE"
+      "published_at": "2026-12-07T17:00:09+00:00",
+      "theme": "science",
+      "thumb": "https://i.ytimg.com/vi/d3uYjWvTrgY/hqdefault.jpg",
+      "title": "Les pires remèdes médicaux de l'histoire (et on y A CRU)"
     },
     {
-      "channel": "EEVblog",
-      "duration_s": 2919,
-      "id": "OIfvUEGezpQ",
+      "channel": "Veritasium",
+      "duration_s": 2248,
+      "id": "A_5xGnBny0k",
       "lang": "en",
-      "published_at": "2026-11-09T01:33:11+00:00",
-      "theme": "electronique",
-      "thumb": "https://i.ytimg.com/vi/OIfvUEGezpQ/hqdefault.jpg",
-      "title": "EEVblog 1785 - Mailbag"
+      "published_at": "2026-12-07T16:43:48+00:00",
+      "theme": "science",
+      "thumb": "https://i.ytimg.com/vi/A_5xGnBny0k/hqdefault.jpg",
+      "title": "Stealth is so much weirder than I thought..."
     }
   ],
   "warnings": []
