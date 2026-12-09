@@ -1,6 +1,6 @@
 {
-  "day": "2026-12-08",
-  "generated_at": "2026-12-08T14:42:49.457932+00:00",
+  "day": "2026-12-09",
+  "generated_at": "2026-12-09T17:05:34.708764+00:00",
   "theme_labels": {
     "chinois": "Chinois",
     "electronique": "Électronique",
@@ -12,54 +12,54 @@
   },
   "videos": [
     {
-      "channel": "HugoDécrypte - Actus du jour",
-      "duration_s": 771,
-      "id": "hM4ZD4CEvCU",
+      "channel": "Underscore_",
+      "duration_s": 1375,
+      "id": "-RZ42Cb2h-g",
       "lang": "fr",
-      "published_at": "2026-12-07T19:00:20+00:00",
-      "theme": "geopolitique",
-      "thumb": "https://i.ytimg.com/vi/hM4ZD4CEvCU/hqdefault.jpg",
-      "title": "Le gouvernement vient de faire des nouvelles annonces"
-    },
-    {
-      "channel": "RealLifeLore",
-      "duration_s": 2117,
-      "id": "Wt1upLNFeDg",
-      "lang": "en",
-      "published_at": "2026-12-05T17:58:21+00:00",
-      "theme": "geopolitique",
-      "thumb": "https://i.ytimg.com/vi/Wt1upLNFeDg/hqdefault.jpg",
-      "title": "The El Salvador-Haiti Situation is INSANE"
+      "published_at": "2026-12-08T16:00:23+00:00",
+      "theme": "ia",
+      "thumb": "https://i.ytimg.com/vi/-RZ42Cb2h-g/hqdefault.jpg",
+      "title": "La trouvaille d'un chercheur dans ces coffres-forts crypto"
     },
     {
       "channel": "ChinesePod",
-      "duration_s": 856,
-      "id": "NvKPCNahZqA",
+      "duration_s": 884,
+      "id": "hGizzLg87kQ",
       "lang": "en",
-      "published_at": "2026-12-07T08:00:24+00:00",
+      "published_at": "2026-12-09T08:00:24+00:00",
       "theme": "chinois",
-      "thumb": "https://i.ytimg.com/vi/NvKPCNahZqA/hqdefault.jpg",
-      "title": "Upper-intermediate | College Kid Expenses"
+      "thumb": "https://i.ytimg.com/vi/hGizzLg87kQ/hqdefault.jpg",
+      "title": "Elementary | Eating in Korea"
     },
     {
-      "channel": "e-penser 2.0",
-      "duration_s": 2360,
-      "id": "d3uYjWvTrgY",
+      "channel": "HugoDécrypte - Actus du jour",
+      "duration_s": 969,
+      "id": "P9IZWFZ7WgM",
       "lang": "fr",
-      "published_at": "2026-12-07T17:00:09+00:00",
-      "theme": "science",
-      "thumb": "https://i.ytimg.com/vi/d3uYjWvTrgY/hqdefault.jpg",
-      "title": "Les pires remèdes médicaux de l'histoire (et on y A CRU)"
+      "published_at": "2026-12-08T19:03:10+00:00",
+      "theme": "geopolitique",
+      "thumb": "https://i.ytimg.com/vi/P9IZWFZ7WgM/hqdefault.jpg",
+      "title": "La candidature de Marine Le Pen est-elle menacée ?"
     },
     {
-      "channel": "Veritasium",
-      "duration_s": 2248,
-      "id": "A_5xGnBny0k",
+      "channel": "EEVblog",
+      "duration_s": 2717,
+      "id": "gGIgqcPabI0",
       "lang": "en",
-      "published_at": "2026-12-07T16:43:48+00:00",
-      "theme": "science",
-      "thumb": "https://i.ytimg.com/vi/A_5xGnBny0k/hqdefault.jpg",
-      "title": "Stealth is so much weirder than I thought..."
+      "published_at": "2026-12-09T12:44:07+00:00",
+      "theme": "electronique",
+      "thumb": "https://i.ytimg.com/vi/gGIgqcPabI0/hqdefault.jpg",
+      "title": "EEVblog 1789 - Sharp X68000 Restoration - Part 1"
+    },
+    {
+      "channel": "Stuff Made Here",
+      "duration_s": 3223,
+      "id": "Om5BiG1LgKI",
+      "lang": "en",
+      "published_at": "2026-12-08T22:10:59+00:00",
+      "theme": "maker",
+      "thumb": "https://i.ytimg.com/vi/Om5BiG1LgKI/hqdefault.jpg",
+      "title": "I went back to my old job to tear down their new 3D printer"
     }
   ],
   "warnings": []
