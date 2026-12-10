@@ -1,6 +1,6 @@
 {
-  "day": "2026-12-09",
-  "generated_at": "2026-12-09T17:05:34.708764+00:00",
+  "day": "2026-12-10",
+  "generated_at": "2026-12-10T18:38:31.477058+00:00",
   "theme_labels": {
     "chinois": "Chinois",
     "electronique": "Électronique",
@@ -12,54 +12,54 @@
   },
   "videos": [
     {
-      "channel": "Underscore_",
-      "duration_s": 1375,
-      "id": "-RZ42Cb2h-g",
-      "lang": "fr",
-      "published_at": "2026-12-08T16:00:23+00:00",
-      "theme": "ia",
-      "thumb": "https://i.ytimg.com/vi/-RZ42Cb2h-g/hqdefault.jpg",
-      "title": "La trouvaille d'un chercheur dans ces coffres-forts crypto"
+      "channel": "ChinesePod",
+      "duration_s": 1132,
+      "id": "kihAet04x20",
+      "lang": "en",
+      "published_at": "2026-12-09T08:00:29+00:00",
+      "theme": "chinois",
+      "thumb": "https://i.ytimg.com/vi/kihAet04x20/hqdefault.jpg",
+      "title": "Intermediate | An Interview for a Private Driver"
     },
     {
-      "channel": "ChinesePod",
-      "duration_s": 884,
-      "id": "hGizzLg87kQ",
+      "channel": "CaspianReport",
+      "duration_s": 900,
+      "id": "3f2Oi4Dsi-k",
       "lang": "en",
-      "published_at": "2026-12-09T08:00:24+00:00",
-      "theme": "chinois",
-      "thumb": "https://i.ytimg.com/vi/hGizzLg87kQ/hqdefault.jpg",
-      "title": "Elementary | Eating in Korea"
+      "published_at": "2026-12-10T16:07:12+00:00",
+      "theme": "geopolitique",
+      "thumb": "https://i.ytimg.com/vi/3f2Oi4Dsi-k/hqdefault.jpg",
+      "title": "Why America can’t build ships anymore"
     },
     {
       "channel": "HugoDécrypte - Actus du jour",
-      "duration_s": 969,
-      "id": "P9IZWFZ7WgM",
+      "duration_s": 781,
+      "id": "wZUy9M_49zI",
       "lang": "fr",
-      "published_at": "2026-12-08T19:03:10+00:00",
+      "published_at": "2026-12-09T19:03:09+00:00",
       "theme": "geopolitique",
-      "thumb": "https://i.ytimg.com/vi/P9IZWFZ7WgM/hqdefault.jpg",
-      "title": "La candidature de Marine Le Pen est-elle menacée ?"
+      "thumb": "https://i.ytimg.com/vi/wZUy9M_49zI/hqdefault.jpg",
+      "title": "C’est historique."
     },
     {
-      "channel": "EEVblog",
-      "duration_s": 2717,
-      "id": "gGIgqcPabI0",
+      "channel": "Technology Connections",
+      "duration_s": 1819,
+      "id": "I1rlK3BKmyA",
       "lang": "en",
-      "published_at": "2026-12-09T12:44:07+00:00",
-      "theme": "electronique",
-      "thumb": "https://i.ytimg.com/vi/gGIgqcPabI0/hqdefault.jpg",
-      "title": "EEVblog 1789 - Sharp X68000 Restoration - Part 1"
+      "published_at": "2026-10-30T17:35:51+00:00",
+      "theme": "ingenierie",
+      "thumb": "https://i.ytimg.com/vi/I1rlK3BKmyA/hqdefault.jpg",
+      "title": "Alkaline batteries are obsolete — but not for the reason you'd think"
     },
     {
-      "channel": "Stuff Made Here",
-      "duration_s": 3223,
-      "id": "Om5BiG1LgKI",
+      "channel": "Real Engineering",
+      "duration_s": 1259,
+      "id": "xod_mCN-K38",
       "lang": "en",
-      "published_at": "2026-12-08T22:10:59+00:00",
-      "theme": "maker",
-      "thumb": "https://i.ytimg.com/vi/Om5BiG1LgKI/hqdefault.jpg",
-      "title": "I went back to my old job to tear down their new 3D printer"
+      "published_at": "2026-11-07T16:32:11+00:00",
+      "theme": "ingenierie",
+      "thumb": "https://i.ytimg.com/vi/xod_mCN-K38/hqdefault.jpg",
+      "title": "What Is Worth Saving Before the ISS Deorbits?"
     }
   ],
   "warnings": []
