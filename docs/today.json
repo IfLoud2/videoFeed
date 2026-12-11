@@ -1,6 +1,6 @@
 {
-  "day": "2026-12-10",
-  "generated_at": "2026-12-10T18:38:31.477058+00:00",
+  "day": "2026-12-11",
+  "generated_at": "2026-12-11T19:54:14.985746+00:00",
   "theme_labels": {
     "chinois": "Chinois",
     "electronique": "Électronique",
@@ -12,54 +12,54 @@
   },
   "videos": [
     {
-      "channel": "ChinesePod",
-      "duration_s": 1132,
-      "id": "kihAet04x20",
+      "channel": "Computerphile",
+      "duration_s": 1206,
+      "id": "Id6T3Bv5BKc",
       "lang": "en",
-      "published_at": "2026-12-09T08:00:29+00:00",
-      "theme": "chinois",
-      "thumb": "https://i.ytimg.com/vi/kihAet04x20/hqdefault.jpg",
-      "title": "Intermediate | An Interview for a Private Driver"
-    },
-    {
-      "channel": "CaspianReport",
-      "duration_s": 900,
-      "id": "3f2Oi4Dsi-k",
-      "lang": "en",
-      "published_at": "2026-12-10T16:07:12+00:00",
-      "theme": "geopolitique",
-      "thumb": "https://i.ytimg.com/vi/3f2Oi4Dsi-k/hqdefault.jpg",
-      "title": "Why America can’t build ships anymore"
+      "published_at": "2026-12-10T19:59:25+00:00",
+      "theme": "ia",
+      "thumb": "https://i.ytimg.com/vi/Id6T3Bv5BKc/hqdefault.jpg",
+      "title": "Microsoft's ASP.net vulnerability: NemesIIS - Computerphile"
     },
     {
       "channel": "HugoDécrypte - Actus du jour",
-      "duration_s": 781,
-      "id": "wZUy9M_49zI",
+      "duration_s": 748,
+      "id": "6WJHGqm-Cn0",
       "lang": "fr",
-      "published_at": "2026-12-09T19:03:09+00:00",
+      "published_at": "2026-12-11T19:00:47+00:00",
       "theme": "geopolitique",
-      "thumb": "https://i.ytimg.com/vi/wZUy9M_49zI/hqdefault.jpg",
-      "title": "C’est historique."
+      "thumb": "https://i.ytimg.com/vi/6WJHGqm-Cn0/hqdefault.jpg",
+      "title": "Netanyahou vient de partir, les conséquences sont importantes"
     },
     {
-      "channel": "Technology Connections",
-      "duration_s": 1819,
-      "id": "I1rlK3BKmyA",
-      "lang": "en",
-      "published_at": "2026-10-30T17:35:51+00:00",
-      "theme": "ingenierie",
-      "thumb": "https://i.ytimg.com/vi/I1rlK3BKmyA/hqdefault.jpg",
-      "title": "Alkaline batteries are obsolete — but not for the reason you'd think"
+      "channel": "Dr Nozman",
+      "duration_s": 930,
+      "id": "vudoTe-R300",
+      "lang": "fr",
+      "published_at": "2026-12-11T17:00:36+00:00",
+      "theme": "science",
+      "thumb": "https://i.ytimg.com/vi/vudoTe-R300/hqdefault.jpg",
+      "title": "Ce monstre marin a réellement existé ? (Le Kraken)"
     },
     {
-      "channel": "Real Engineering",
-      "duration_s": 1259,
-      "id": "xod_mCN-K38",
+      "channel": "EEVblog",
+      "duration_s": 1433,
+      "id": "QRvHsN0J4jY",
       "lang": "en",
-      "published_at": "2026-11-07T16:32:11+00:00",
-      "theme": "ingenierie",
-      "thumb": "https://i.ytimg.com/vi/xod_mCN-K38/hqdefault.jpg",
-      "title": "What Is Worth Saving Before the ISS Deorbits?"
+      "published_at": "2026-12-11T12:19:56+00:00",
+      "theme": "electronique",
+      "thumb": "https://i.ytimg.com/vi/QRvHsN0J4jY/hqdefault.jpg",
+      "title": "EEVblog 1790 - It's Alive! Sharp X68000 Restoration Part 2"
+    },
+    {
+      "channel": "Le Dessous des Cartes - ARTE",
+      "duration_s": 936,
+      "id": "dkUICXZTg5s",
+      "lang": "fr",
+      "published_at": "2026-12-11T17:00:31+00:00",
+      "theme": "geopolitique",
+      "thumb": "https://i.ytimg.com/vi/dkUICXZTg5s/hqdefault.jpg",
+      "title": "Guerre des puces : au-delà de la rivalité États-Unis - Chine ? | Une leçon de géopolitique | ARTE"
     }
   ],
   "warnings": []
