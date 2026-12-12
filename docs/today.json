@@ -1,6 +1,6 @@
 {
-  "day": "2026-12-11",
-  "generated_at": "2026-12-11T19:54:14.985746+00:00",
+  "day": "2026-12-12",
+  "generated_at": "2026-12-12T18:38:37.031113+00:00",
   "theme_labels": {
     "chinois": "Chinois",
     "electronique": "Électronique",
@@ -12,54 +12,54 @@
   },
   "videos": [
     {
-      "channel": "Computerphile",
-      "duration_s": 1206,
-      "id": "Id6T3Bv5BKc",
+      "channel": "ChinesePod",
+      "duration_s": 741,
+      "id": "D6BBjEPzJbM",
       "lang": "en",
-      "published_at": "2026-12-10T19:59:25+00:00",
-      "theme": "ia",
-      "thumb": "https://i.ytimg.com/vi/Id6T3Bv5BKc/hqdefault.jpg",
-      "title": "Microsoft's ASP.net vulnerability: NemesIIS - Computerphile"
+      "published_at": "2026-12-11T08:00:16+00:00",
+      "theme": "chinois",
+      "thumb": "https://i.ytimg.com/vi/D6BBjEPzJbM/hqdefault.jpg",
+      "title": "Upper-intermediate | Overcrowded Apartment"
+    },
+    {
+      "channel": "Real Engineering",
+      "duration_s": 807,
+      "id": "A2jVyZbmw7A",
+      "lang": "en",
+      "published_at": "2026-12-12T16:04:26+00:00",
+      "theme": "ingenierie",
+      "thumb": "https://i.ytimg.com/vi/A2jVyZbmw7A/hqdefault.jpg",
+      "title": "The Insane Engineering of Nokia 3310"
     },
     {
       "channel": "HugoDécrypte - Actus du jour",
-      "duration_s": 748,
-      "id": "6WJHGqm-Cn0",
+      "duration_s": 708,
+      "id": "SPeDm1Qy8KY",
       "lang": "fr",
-      "published_at": "2026-12-11T19:00:47+00:00",
+      "published_at": "2026-12-10T19:00:23+00:00",
       "theme": "geopolitique",
-      "thumb": "https://i.ytimg.com/vi/6WJHGqm-Cn0/hqdefault.jpg",
-      "title": "Netanyahou vient de partir, les conséquences sont importantes"
+      "thumb": "https://i.ytimg.com/vi/SPeDm1Qy8KY/hqdefault.jpg",
+      "title": "La présidentielle sûrement décalée, voici pourquoi"
     },
     {
-      "channel": "Dr Nozman",
-      "duration_s": 930,
-      "id": "vudoTe-R300",
-      "lang": "fr",
-      "published_at": "2026-12-11T17:00:36+00:00",
-      "theme": "science",
-      "thumb": "https://i.ytimg.com/vi/vudoTe-R300/hqdefault.jpg",
-      "title": "Ce monstre marin a réellement existé ? (Le Kraken)"
-    },
-    {
-      "channel": "EEVblog",
-      "duration_s": 1433,
-      "id": "QRvHsN0J4jY",
+      "channel": "Veritasium",
+      "duration_s": 3956,
+      "id": "KfODG5REyss",
       "lang": "en",
-      "published_at": "2026-12-11T12:19:56+00:00",
-      "theme": "electronique",
-      "thumb": "https://i.ytimg.com/vi/QRvHsN0J4jY/hqdefault.jpg",
-      "title": "EEVblog 1790 - It's Alive! Sharp X68000 Restoration Part 2"
+      "published_at": "2026-11-04T15:52:59+00:00",
+      "theme": "science",
+      "thumb": "https://i.ytimg.com/vi/KfODG5REyss/hqdefault.jpg",
+      "title": "I finally saw quantum physics with my own eyes... (It's spookier than I expected)"
     },
     {
-      "channel": "Le Dessous des Cartes - ARTE",
-      "duration_s": 936,
-      "id": "dkUICXZTg5s",
-      "lang": "fr",
-      "published_at": "2026-12-11T17:00:31+00:00",
-      "theme": "geopolitique",
-      "thumb": "https://i.ytimg.com/vi/dkUICXZTg5s/hqdefault.jpg",
-      "title": "Guerre des puces : au-delà de la rivalité États-Unis - Chine ? | Une leçon de géopolitique | ARTE"
+      "channel": "Computerphile",
+      "duration_s": 1476,
+      "id": "NDgS__J1U-M",
+      "lang": "en",
+      "published_at": "2026-10-30T15:47:25+00:00",
+      "theme": "ia",
+      "thumb": "https://i.ytimg.com/vi/NDgS__J1U-M/hqdefault.jpg",
+      "title": "The Private Key Mistake! (TLS Key set to \"4\") - Computerphile"
     }
   ],
   "warnings": []
