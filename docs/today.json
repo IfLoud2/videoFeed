@@ -1,6 +1,6 @@
 {
-  "day": "2026-12-12",
-  "generated_at": "2026-12-12T18:38:37.031113+00:00",
+  "day": "2026-12-13",
+  "generated_at": "2026-12-13T18:06:38.537509+00:00",
   "theme_labels": {
     "chinois": "Chinois",
     "electronique": "Électronique",
@@ -13,53 +13,53 @@
   "videos": [
     {
       "channel": "ChinesePod",
-      "duration_s": 741,
-      "id": "D6BBjEPzJbM",
+      "duration_s": 865,
+      "id": "hhhpLX3WK4s",
       "lang": "en",
-      "published_at": "2026-12-11T08:00:16+00:00",
+      "published_at": "2026-12-11T08:00:21+00:00",
       "theme": "chinois",
-      "thumb": "https://i.ytimg.com/vi/D6BBjEPzJbM/hqdefault.jpg",
-      "title": "Upper-intermediate | Overcrowded Apartment"
-    },
-    {
-      "channel": "Real Engineering",
-      "duration_s": 807,
-      "id": "A2jVyZbmw7A",
-      "lang": "en",
-      "published_at": "2026-12-12T16:04:26+00:00",
-      "theme": "ingenierie",
-      "thumb": "https://i.ytimg.com/vi/A2jVyZbmw7A/hqdefault.jpg",
-      "title": "The Insane Engineering of Nokia 3310"
+      "thumb": "https://i.ytimg.com/vi/hhhpLX3WK4s/hqdefault.jpg",
+      "title": "Elementary | I Really Can't Sing!"
     },
     {
       "channel": "HugoDécrypte - Actus du jour",
-      "duration_s": 708,
-      "id": "SPeDm1Qy8KY",
+      "duration_s": 585,
+      "id": "rjYxKNIypd4",
       "lang": "fr",
-      "published_at": "2026-12-10T19:00:23+00:00",
+      "published_at": "2026-12-13T13:20:21+00:00",
       "theme": "geopolitique",
-      "thumb": "https://i.ytimg.com/vi/SPeDm1Qy8KY/hqdefault.jpg",
-      "title": "La présidentielle sûrement décalée, voici pourquoi"
+      "thumb": "https://i.ytimg.com/vi/rjYxKNIypd4/hqdefault.jpg",
+      "title": "C’est officiel : acheter est désormais mission impossible pour beaucoup"
     },
     {
-      "channel": "Veritasium",
-      "duration_s": 3956,
-      "id": "KfODG5REyss",
+      "channel": "CaspianReport",
+      "duration_s": 835,
+      "id": "DZ1xQbFJOzo",
       "lang": "en",
-      "published_at": "2026-11-04T15:52:59+00:00",
-      "theme": "science",
-      "thumb": "https://i.ytimg.com/vi/KfODG5REyss/hqdefault.jpg",
-      "title": "I finally saw quantum physics with my own eyes... (It's spookier than I expected)"
+      "published_at": "2026-11-10T09:33:33+00:00",
+      "theme": "geopolitique",
+      "thumb": "https://i.ytimg.com/vi/DZ1xQbFJOzo/hqdefault.jpg",
+      "title": "Why Myanmar’s civil war is so profitable"
     },
     {
-      "channel": "Computerphile",
-      "duration_s": 1476,
-      "id": "NDgS__J1U-M",
-      "lang": "en",
-      "published_at": "2026-10-30T15:47:25+00:00",
+      "channel": "Underscore_",
+      "duration_s": 2073,
+      "id": "TMRT1mObK8U",
+      "lang": "fr",
+      "published_at": "2026-11-05T14:45:58+00:00",
       "theme": "ia",
-      "thumb": "https://i.ytimg.com/vi/NDgS__J1U-M/hqdefault.jpg",
-      "title": "The Private Key Mistake! (TLS Key set to \"4\") - Computerphile"
+      "thumb": "https://i.ytimg.com/vi/TMRT1mObK8U/hqdefault.jpg",
+      "title": "Polymarket : il traque les parieurs qui ne perdent jamais (tout est sur la blockchain)"
+    },
+    {
+      "channel": "e-penser 2.0",
+      "duration_s": 2156,
+      "id": "7zp6q9jN5bk",
+      "lang": "fr",
+      "published_at": "2026-11-02T17:00:24+00:00",
+      "theme": "science",
+      "thumb": "https://i.ytimg.com/vi/7zp6q9jN5bk/hqdefault.jpg",
+      "title": "Pourquoi la science capitule face au rhume ?"
     }
   ],
   "warnings": []
