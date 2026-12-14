@@ -1,6 +1,6 @@
 {
-  "day": "2026-12-13",
-  "generated_at": "2026-12-13T18:06:38.537509+00:00",
+  "day": "2026-12-14",
+  "generated_at": "2026-12-14T19:45:29.757631+00:00",
   "theme_labels": {
     "chinois": "Chinois",
     "electronique": "Électronique",
@@ -13,53 +13,53 @@
   "videos": [
     {
       "channel": "ChinesePod",
-      "duration_s": 865,
-      "id": "hhhpLX3WK4s",
+      "duration_s": 972,
+      "id": "WkK4m25XV6I",
       "lang": "en",
-      "published_at": "2026-12-11T08:00:21+00:00",
+      "published_at": "2026-12-14T08:00:36+00:00",
       "theme": "chinois",
-      "thumb": "https://i.ytimg.com/vi/hhhpLX3WK4s/hqdefault.jpg",
-      "title": "Elementary | I Really Can't Sing!"
-    },
-    {
-      "channel": "HugoDécrypte - Actus du jour",
-      "duration_s": 585,
-      "id": "rjYxKNIypd4",
-      "lang": "fr",
-      "published_at": "2026-12-13T13:20:21+00:00",
-      "theme": "geopolitique",
-      "thumb": "https://i.ytimg.com/vi/rjYxKNIypd4/hqdefault.jpg",
-      "title": "C’est officiel : acheter est désormais mission impossible pour beaucoup"
-    },
-    {
-      "channel": "CaspianReport",
-      "duration_s": 835,
-      "id": "DZ1xQbFJOzo",
-      "lang": "en",
-      "published_at": "2026-11-10T09:33:33+00:00",
-      "theme": "geopolitique",
-      "thumb": "https://i.ytimg.com/vi/DZ1xQbFJOzo/hqdefault.jpg",
-      "title": "Why Myanmar’s civil war is so profitable"
-    },
-    {
-      "channel": "Underscore_",
-      "duration_s": 2073,
-      "id": "TMRT1mObK8U",
-      "lang": "fr",
-      "published_at": "2026-11-05T14:45:58+00:00",
-      "theme": "ia",
-      "thumb": "https://i.ytimg.com/vi/TMRT1mObK8U/hqdefault.jpg",
-      "title": "Polymarket : il traque les parieurs qui ne perdent jamais (tout est sur la blockchain)"
+      "thumb": "https://i.ytimg.com/vi/WkK4m25XV6I/hqdefault.jpg",
+      "title": "Elementary | Annual Meeting"
     },
     {
       "channel": "e-penser 2.0",
-      "duration_s": 2156,
-      "id": "7zp6q9jN5bk",
+      "duration_s": 2174,
+      "id": "AIj8zSMneeo",
       "lang": "fr",
-      "published_at": "2026-11-02T17:00:24+00:00",
+      "published_at": "2026-12-14T17:00:00+00:00",
       "theme": "science",
-      "thumb": "https://i.ytimg.com/vi/7zp6q9jN5bk/hqdefault.jpg",
-      "title": "Pourquoi la science capitule face au rhume ?"
+      "thumb": "https://i.ytimg.com/vi/AIj8zSMneeo/hqdefault.jpg",
+      "title": "Pourquoi la grippe est TERRIFIANTE, mais on s'en fout ?"
+    },
+    {
+      "channel": "HugoDécrypte - Actus du jour",
+      "duration_s": 766,
+      "id": "UAPMkYEiaAo",
+      "lang": "fr",
+      "published_at": "2026-12-14T19:00:34+00:00",
+      "theme": "geopolitique",
+      "thumb": "https://i.ytimg.com/vi/UAPMkYEiaAo/hqdefault.jpg",
+      "title": "Un nouveau 17 octobre samedi ?"
+    },
+    {
+      "channel": "EEVblog",
+      "duration_s": 2591,
+      "id": "BEKRoZj6otc",
+      "lang": "en",
+      "published_at": "2026-10-31T01:30:01+00:00",
+      "theme": "electronique",
+      "thumb": "https://i.ytimg.com/vi/BEKRoZj6otc/hqdefault.jpg",
+      "title": "EEVblog 1783 - Can AI Reverse Engineer the 121GW Multimeter Firmware?"
+    },
+    {
+      "channel": "RealLifeLore",
+      "duration_s": 2508,
+      "id": "NcsU6Z8J8lw",
+      "lang": "en",
+      "published_at": "2026-11-14T15:35:10+00:00",
+      "theme": "geopolitique",
+      "thumb": "https://i.ytimg.com/vi/NcsU6Z8J8lw/hqdefault.jpg",
+      "title": "How the Cascadia Megaquake Will Change America Forever"
     }
   ],
   "warnings": []
