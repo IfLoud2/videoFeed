@@ -1,6 +1,6 @@
 {
-  "day": "2026-12-16",
-  "generated_at": "2026-12-15T23:31:13.790963+00:00",
+  "day": "2026-12-17",
+  "generated_at": "2026-12-17T10:12:44.536570+00:00",
   "theme_labels": {
     "chinois": "Chinois",
     "electronique": "Électronique",
@@ -12,55 +12,57 @@
   },
   "videos": [
     {
-      "channel": "ChinesePod",
-      "duration_s": 808,
-      "id": "_gGSt4c_VBk",
+      "channel": "3Blue1Brown",
+      "duration_s": 1038,
+      "id": "j2OwxOGwadU",
       "lang": "en",
-      "published_at": "2026-12-14T08:00:36+00:00",
-      "theme": "chinois",
-      "thumb": "https://i.ytimg.com/vi/_gGSt4c_VBk/hqdefault.jpg",
-      "title": "Intermediate | Market Prices for Seafood"
-    },
-    {
-      "channel": "Practical Engineering",
-      "duration_s": 1305,
-      "id": "WH4E2UaiTiQ",
-      "lang": "en",
-      "published_at": "2026-12-15T14:00:01+00:00",
-      "theme": "ingenierie",
-      "thumb": "https://i.ytimg.com/vi/WH4E2UaiTiQ/hqdefault.jpg",
-      "title": "The Secret Pipe Saving Europe’s Most Fairytale Lake"
-    },
-    {
-      "channel": "Kurzgesagt – In a Nutshell",
-      "duration_s": 959,
-      "id": "h_eoe--f5Jk",
-      "lang": "en",
-      "published_at": "2026-12-15T15:00:07+00:00",
+      "published_at": "2026-12-16T22:51:55+00:00",
       "theme": "science",
-      "thumb": "https://i.ytimg.com/vi/h_eoe--f5Jk/hqdefault.jpg",
-      "title": "The Most Terrifying Virus on Earth"
+      "thumb": "https://i.ytimg.com/vi/j2OwxOGwadU/hqdefault.jpg",
+      "title": "This solution defies* expectations"
     },
     {
-      "channel": "HugoDécrypte - Actus du jour",
-      "duration_s": 815,
-      "id": "KbqFJqxNQvU",
-      "lang": "fr",
-      "published_at": "2026-12-15T19:00:30+00:00",
+      "channel": "ChinesePod",
+      "duration_s": 657,
+      "id": "orFNlA80VIM",
+      "lang": "en",
+      "published_at": "2026-12-16T08:00:12+00:00",
+      "theme": "chinois",
+      "thumb": "https://i.ytimg.com/vi/orFNlA80VIM/hqdefault.jpg",
+      "title": "Elementary | The Riddle of Three Sons"
+    },
+    {
+      "channel": "RealLifeLore",
+      "duration_s": 3135,
+      "id": "ElVSJc7ya7c",
+      "lang": "en",
+      "published_at": "2026-12-16T17:53:00+00:00",
       "theme": "geopolitique",
-      "thumb": "https://i.ytimg.com/vi/KbqFJqxNQvU/hqdefault.jpg",
-      "title": "CNews, CFini ?"
+      "thumb": "https://i.ytimg.com/vi/ElVSJc7ya7c/hqdefault.jpg",
+      "title": "The African Dictator Iceberg Begins"
     },
     {
-      "channel": "Underscore_",
-      "duration_s": 2853,
-      "id": "nj02jmGlZwc",
-      "lang": "fr",
-      "published_at": "2026-11-02T14:38:22+00:00",
+      "channel": "Wendover Productions",
+      "duration_s": 1159,
+      "id": "s03YMVDpryA",
+      "lang": "en",
+      "published_at": "2026-12-16T16:30:09+00:00",
+      "theme": "geopolitique",
+      "thumb": "https://i.ytimg.com/vi/s03YMVDpryA/hqdefault.jpg",
+      "title": "China’s Growing Influence in the Amazon"
+    },
+    {
+      "channel": "Computerphile",
+      "duration_s": 1378,
+      "id": "ePvpdsQUFqQ",
+      "lang": "en",
+      "published_at": "2026-12-16T14:00:33+00:00",
       "theme": "ia",
-      "thumb": "https://i.ytimg.com/vi/nj02jmGlZwc/hqdefault.jpg",
-      "title": "Moshi : pourquoi les géants de la tech s'appuie sur cette IA parisienne"
+      "thumb": "https://i.ytimg.com/vi/ePvpdsQUFqQ/hqdefault.jpg",
+      "title": "Why Distributed Systems Crash Under Load (The Microsoft Bug) - Computerphile"
     }
   ],
-  "warnings": []
+  "warnings": [
+    "Aucune vidéo récente pour le thème : Projets"
+  ]
 }
