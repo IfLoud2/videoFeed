@@ -1,6 +1,6 @@
 {
-  "day": "2026-12-17",
-  "generated_at": "2026-12-17T10:12:44.536570+00:00",
+  "day": "2026-12-18",
+  "generated_at": "2026-12-18T09:54:15.751740+00:00",
   "theme_labels": {
     "chinois": "Chinois",
     "electronique": "Électronique",
@@ -12,57 +12,59 @@
   },
   "videos": [
     {
-      "channel": "3Blue1Brown",
-      "duration_s": 1038,
-      "id": "j2OwxOGwadU",
-      "lang": "en",
-      "published_at": "2026-12-16T22:51:55+00:00",
-      "theme": "science",
-      "thumb": "https://i.ytimg.com/vi/j2OwxOGwadU/hqdefault.jpg",
-      "title": "This solution defies* expectations"
-    },
-    {
       "channel": "ChinesePod",
-      "duration_s": 657,
-      "id": "orFNlA80VIM",
+      "duration_s": 1003,
+      "id": "AIWwEISeh0E",
       "lang": "en",
-      "published_at": "2026-12-16T08:00:12+00:00",
+      "published_at": "2026-12-18T08:00:21+00:00",
       "theme": "chinois",
-      "thumb": "https://i.ytimg.com/vi/orFNlA80VIM/hqdefault.jpg",
-      "title": "Elementary | The Riddle of Three Sons"
+      "thumb": "https://i.ytimg.com/vi/AIWwEISeh0E/hqdefault.jpg",
+      "title": "Intermediate | National Stereotypes"
     },
     {
-      "channel": "RealLifeLore",
-      "duration_s": 3135,
-      "id": "ElVSJc7ya7c",
-      "lang": "en",
-      "published_at": "2026-12-16T17:53:00+00:00",
+      "channel": "HugoDécrypte - Actus du jour",
+      "duration_s": 846,
+      "id": "88P68zfm-o4",
+      "lang": "fr",
+      "published_at": "2026-12-16T19:05:57+00:00",
       "theme": "geopolitique",
-      "thumb": "https://i.ytimg.com/vi/ElVSJc7ya7c/hqdefault.jpg",
-      "title": "The African Dictator Iceberg Begins"
+      "thumb": "https://i.ytimg.com/vi/88P68zfm-o4/hqdefault.jpg",
+      "title": "Si vous payez des impôts, regardez cette vidéo"
     },
     {
-      "channel": "Wendover Productions",
-      "duration_s": 1159,
-      "id": "s03YMVDpryA",
+      "channel": "EEVblog",
+      "duration_s": 872,
+      "id": "KAqgE4Q6p50",
       "lang": "en",
-      "published_at": "2026-12-16T16:30:09+00:00",
+      "published_at": "2026-12-17T22:31:28+00:00",
+      "theme": "electronique",
+      "thumb": "https://i.ytimg.com/vi/KAqgE4Q6p50/hqdefault.jpg",
+      "title": "EEVblog 1791 - 7 Year Alkaline Battery Leakage Experiment"
+    },
+    {
+      "channel": "CaspianReport",
+      "duration_s": 840,
+      "id": "YyrA8VNj71I",
+      "lang": "en",
+      "published_at": "2026-12-16T19:52:22+00:00",
       "theme": "geopolitique",
-      "thumb": "https://i.ytimg.com/vi/s03YMVDpryA/hqdefault.jpg",
-      "title": "China’s Growing Influence in the Amazon"
+      "thumb": "https://i.ytimg.com/vi/YyrA8VNj71I/hqdefault.jpg",
+      "title": "Ukraine needs troops at home but sends them to Africa"
     },
     {
-      "channel": "Computerphile",
-      "duration_s": 1378,
-      "id": "ePvpdsQUFqQ",
+      "channel": "Technology Connections",
+      "duration_s": 1381,
+      "id": "qh44Mo3mRzg",
       "lang": "en",
-      "published_at": "2026-12-16T14:00:33+00:00",
-      "theme": "ia",
-      "thumb": "https://i.ytimg.com/vi/ePvpdsQUFqQ/hqdefault.jpg",
-      "title": "Why Distributed Systems Crash Under Load (The Microsoft Bug) - Computerphile"
+      "published_at": "2026-11-03T15:00:35+00:00",
+      "theme": "ingenierie",
+      "thumb": "https://i.ytimg.com/vi/qh44Mo3mRzg/hqdefault.jpg",
+      "title": "Why does a loose gas cap turn on the check engine light?"
     }
   ],
   "warnings": [
-    "Aucune vidéo récente pour le thème : Projets"
+    "Aucune vidéo récente pour le thème : IA",
+    "Aucune vidéo récente pour le thème : Projets",
+    "Aucune vidéo récente pour le thème : Science"
   ]
 }
