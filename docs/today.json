@@ -1,6 +1,6 @@
 {
-  "day": "2026-12-18",
-  "generated_at": "2026-12-18T09:54:15.751740+00:00",
+  "day": "2026-12-19",
+  "generated_at": "2026-12-19T09:28:37.156105+00:00",
   "theme_labels": {
     "chinois": "Chinois",
     "electronique": "Électronique",
@@ -12,59 +12,58 @@
   },
   "videos": [
     {
-      "channel": "ChinesePod",
-      "duration_s": 1003,
-      "id": "AIWwEISeh0E",
+      "channel": "Dr Nozman",
+      "duration_s": 1240,
+      "id": "sJCwpFwFxoY",
+      "lang": "fr",
+      "published_at": "2026-12-18T17:00:00+00:00",
+      "theme": "science",
+      "thumb": "https://i.ytimg.com/vi/sJCwpFwFxoY/hqdefault.jpg",
+      "title": "Jouer à GTA 6 rend violent ? "
+    },
+    {
+      "channel": "Computerphile",
+      "duration_s": 798,
+      "id": "GjPUCgL7YdA",
       "lang": "en",
-      "published_at": "2026-12-18T08:00:21+00:00",
-      "theme": "chinois",
-      "thumb": "https://i.ytimg.com/vi/AIWwEISeh0E/hqdefault.jpg",
-      "title": "Intermediate | National Stereotypes"
+      "published_at": "2026-12-18T15:15:01+00:00",
+      "theme": "ia",
+      "thumb": "https://i.ytimg.com/vi/GjPUCgL7YdA/hqdefault.jpg",
+      "title": "Root Access in One Second: Linux Dirty Wrap - Computerphile"
+    },
+    {
+      "channel": "Le Dessous des Cartes - ARTE",
+      "duration_s": 931,
+      "id": "34OGaWEAMmI",
+      "lang": "fr",
+      "published_at": "2026-12-18T17:00:33+00:00",
+      "theme": "geopolitique",
+      "thumb": "https://i.ytimg.com/vi/34OGaWEAMmI/hqdefault.jpg",
+      "title": "Les Européens : quels atouts pour peser dans le monde ? | Une leçon de géopolitique | ARTE"
     },
     {
       "channel": "HugoDécrypte - Actus du jour",
-      "duration_s": 846,
-      "id": "88P68zfm-o4",
+      "duration_s": 817,
+      "id": "NTOfMNvsLgU",
       "lang": "fr",
-      "published_at": "2026-12-16T19:05:57+00:00",
+      "published_at": "2026-12-18T19:00:24+00:00",
       "theme": "geopolitique",
-      "thumb": "https://i.ytimg.com/vi/88P68zfm-o4/hqdefault.jpg",
-      "title": "Si vous payez des impôts, regardez cette vidéo"
+      "thumb": "https://i.ytimg.com/vi/NTOfMNvsLgU/hqdefault.jpg",
+      "title": "Trump se prépare à attaquer Cuba"
     },
     {
       "channel": "EEVblog",
-      "duration_s": 872,
-      "id": "KAqgE4Q6p50",
+      "duration_s": 1507,
+      "id": "ZDVlfXcyT1o",
       "lang": "en",
-      "published_at": "2026-12-17T22:31:28+00:00",
+      "published_at": "2026-12-18T21:39:06+00:00",
       "theme": "electronique",
-      "thumb": "https://i.ytimg.com/vi/KAqgE4Q6p50/hqdefault.jpg",
-      "title": "EEVblog 1791 - 7 Year Alkaline Battery Leakage Experiment"
-    },
-    {
-      "channel": "CaspianReport",
-      "duration_s": 840,
-      "id": "YyrA8VNj71I",
-      "lang": "en",
-      "published_at": "2026-12-16T19:52:22+00:00",
-      "theme": "geopolitique",
-      "thumb": "https://i.ytimg.com/vi/YyrA8VNj71I/hqdefault.jpg",
-      "title": "Ukraine needs troops at home but sends them to Africa"
-    },
-    {
-      "channel": "Technology Connections",
-      "duration_s": 1381,
-      "id": "qh44Mo3mRzg",
-      "lang": "en",
-      "published_at": "2026-11-03T15:00:35+00:00",
-      "theme": "ingenierie",
-      "thumb": "https://i.ytimg.com/vi/qh44Mo3mRzg/hqdefault.jpg",
-      "title": "Why does a loose gas cap turn on the check engine light?"
+      "thumb": "https://i.ytimg.com/vi/ZDVlfXcyT1o/hqdefault.jpg",
+      "title": "EEVblog 1792 - I Coded a game 35 Year Ago. Claude AI just made it playable again"
     }
   ],
   "warnings": [
-    "Aucune vidéo récente pour le thème : IA",
-    "Aucune vidéo récente pour le thème : Projets",
-    "Aucune vidéo récente pour le thème : Science"
+    "Aucune vidéo récente pour le thème : Ingénierie",
+    "Aucune vidéo récente pour le thème : Projets"
   ]
 }
