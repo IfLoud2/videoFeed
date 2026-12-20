@@ -1,6 +1,6 @@
 {
-  "day": "2026-12-19",
-  "generated_at": "2026-12-19T09:28:37.156105+00:00",
+  "day": "2026-12-20",
+  "generated_at": "2026-12-20T09:36:48.363215+00:00",
   "theme_labels": {
     "chinois": "Chinois",
     "electronique": "Électronique",
@@ -12,58 +12,59 @@
   },
   "videos": [
     {
-      "channel": "Dr Nozman",
-      "duration_s": 1240,
-      "id": "sJCwpFwFxoY",
-      "lang": "fr",
-      "published_at": "2026-12-18T17:00:00+00:00",
-      "theme": "science",
-      "thumb": "https://i.ytimg.com/vi/sJCwpFwFxoY/hqdefault.jpg",
-      "title": "Jouer à GTA 6 rend violent ? "
-    },
-    {
-      "channel": "Computerphile",
-      "duration_s": 798,
-      "id": "GjPUCgL7YdA",
+      "channel": "ChinesePod",
+      "duration_s": 1033,
+      "id": "gfv8xNBwfZw",
       "lang": "en",
-      "published_at": "2026-12-18T15:15:01+00:00",
-      "theme": "ia",
-      "thumb": "https://i.ytimg.com/vi/GjPUCgL7YdA/hqdefault.jpg",
-      "title": "Root Access in One Second: Linux Dirty Wrap - Computerphile"
-    },
-    {
-      "channel": "Le Dessous des Cartes - ARTE",
-      "duration_s": 931,
-      "id": "34OGaWEAMmI",
-      "lang": "fr",
-      "published_at": "2026-12-18T17:00:33+00:00",
-      "theme": "geopolitique",
-      "thumb": "https://i.ytimg.com/vi/34OGaWEAMmI/hqdefault.jpg",
-      "title": "Les Européens : quels atouts pour peser dans le monde ? | Une leçon de géopolitique | ARTE"
+      "published_at": "2026-12-18T08:00:38+00:00",
+      "theme": "chinois",
+      "thumb": "https://i.ytimg.com/vi/gfv8xNBwfZw/hqdefault.jpg",
+      "title": "Elementary | Don't Spank the Kid"
     },
     {
       "channel": "HugoDécrypte - Actus du jour",
-      "duration_s": 817,
-      "id": "NTOfMNvsLgU",
+      "duration_s": 683,
+      "id": "xmncmmTery0",
       "lang": "fr",
-      "published_at": "2026-12-18T19:00:24+00:00",
+      "published_at": "2026-12-19T19:23:24+00:00",
       "theme": "geopolitique",
-      "thumb": "https://i.ytimg.com/vi/NTOfMNvsLgU/hqdefault.jpg",
-      "title": "Trump se prépare à attaquer Cuba"
+      "thumb": "https://i.ytimg.com/vi/xmncmmTery0/hqdefault.jpg",
+      "title": "L’IA a clairement franchi un cap ces derniers mois."
     },
     {
-      "channel": "EEVblog",
-      "duration_s": 1507,
-      "id": "ZDVlfXcyT1o",
+      "channel": "Johnny Harris",
+      "duration_s": 2706,
+      "id": "TH9gLyvOmlA",
       "lang": "en",
-      "published_at": "2026-12-18T21:39:06+00:00",
+      "published_at": "2026-12-19T13:01:55+00:00",
+      "theme": "geopolitique",
+      "thumb": "https://i.ytimg.com/vi/TH9gLyvOmlA/hqdefault.jpg",
+      "title": "This Town is Being Buried Alive"
+    },
+    {
+      "channel": "Real Engineering",
+      "duration_s": 1896,
+      "id": "3edb4xqo-k4",
+      "lang": "en",
+      "published_at": "2026-12-19T15:00:10+00:00",
+      "theme": "ingenierie",
+      "thumb": "https://i.ytimg.com/vi/3edb4xqo-k4/hqdefault.jpg",
+      "title": "Why Solar Won't Work on the Moon"
+    },
+    {
+      "channel": "GreatScott!",
+      "duration_s": 743,
+      "id": "N15lYh-jwaA",
+      "lang": "en",
+      "published_at": "2026-11-08T15:46:17+00:00",
       "theme": "electronique",
-      "thumb": "https://i.ytimg.com/vi/ZDVlfXcyT1o/hqdefault.jpg",
-      "title": "EEVblog 1792 - I Coded a game 35 Year Ago. Claude AI just made it playable again"
+      "thumb": "https://i.ytimg.com/vi/N15lYh-jwaA/hqdefault.jpg",
+      "title": "Point at Anything and Control It — Did I Build the Future Remote?"
     }
   ],
   "warnings": [
-    "Aucune vidéo récente pour le thème : Ingénierie",
-    "Aucune vidéo récente pour le thème : Projets"
+    "Aucune vidéo récente pour le thème : IA",
+    "Aucune vidéo récente pour le thème : Projets",
+    "Aucune vidéo récente pour le thème : Science"
   ]
 }
