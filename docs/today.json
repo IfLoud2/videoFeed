@@ -1,6 +1,6 @@
 {
-  "day": "2026-12-20",
-  "generated_at": "2026-12-20T09:36:48.363215+00:00",
+  "day": "2026-12-21",
+  "generated_at": "2026-12-21T10:57:13.688924+00:00",
   "theme_labels": {
     "chinois": "Chinois",
     "electronique": "Électronique",
@@ -13,57 +13,58 @@
   "videos": [
     {
       "channel": "ChinesePod",
-      "duration_s": 1033,
-      "id": "gfv8xNBwfZw",
+      "duration_s": 756,
+      "id": "V0SWCaX2hvM",
       "lang": "en",
-      "published_at": "2026-12-18T08:00:38+00:00",
+      "published_at": "2026-12-21T08:00:07+00:00",
       "theme": "chinois",
-      "thumb": "https://i.ytimg.com/vi/gfv8xNBwfZw/hqdefault.jpg",
-      "title": "Elementary | Don't Spank the Kid"
-    },
-    {
-      "channel": "HugoDécrypte - Actus du jour",
-      "duration_s": 683,
-      "id": "xmncmmTery0",
-      "lang": "fr",
-      "published_at": "2026-12-19T19:23:24+00:00",
-      "theme": "geopolitique",
-      "thumb": "https://i.ytimg.com/vi/xmncmmTery0/hqdefault.jpg",
-      "title": "L’IA a clairement franchi un cap ces derniers mois."
-    },
-    {
-      "channel": "Johnny Harris",
-      "duration_s": 2706,
-      "id": "TH9gLyvOmlA",
-      "lang": "en",
-      "published_at": "2026-12-19T13:01:55+00:00",
-      "theme": "geopolitique",
-      "thumb": "https://i.ytimg.com/vi/TH9gLyvOmlA/hqdefault.jpg",
-      "title": "This Town is Being Buried Alive"
-    },
-    {
-      "channel": "Real Engineering",
-      "duration_s": 1896,
-      "id": "3edb4xqo-k4",
-      "lang": "en",
-      "published_at": "2026-12-19T15:00:10+00:00",
-      "theme": "ingenierie",
-      "thumb": "https://i.ytimg.com/vi/3edb4xqo-k4/hqdefault.jpg",
-      "title": "Why Solar Won't Work on the Moon"
+      "thumb": "https://i.ytimg.com/vi/V0SWCaX2hvM/hqdefault.jpg",
+      "title": "Elementary | Where Are My Socks?"
     },
     {
       "channel": "GreatScott!",
-      "duration_s": 743,
-      "id": "N15lYh-jwaA",
+      "duration_s": 906,
+      "id": "bDTyTQatyIY",
       "lang": "en",
-      "published_at": "2026-11-08T15:46:17+00:00",
+      "published_at": "2026-12-20T15:52:00+00:00",
       "theme": "electronique",
-      "thumb": "https://i.ytimg.com/vi/N15lYh-jwaA/hqdefault.jpg",
-      "title": "Point at Anything and Control It — Did I Build the Future Remote?"
+      "thumb": "https://i.ytimg.com/vi/bDTyTQatyIY/hqdefault.jpg",
+      "title": "I tried finding Hidden Gems on AliExpress AGAIN! (Part 22)"
+    },
+    {
+      "channel": "HugoDécrypte - Actus du jour",
+      "duration_s": 887,
+      "id": "rvw1B68vrXE",
+      "lang": "fr",
+      "published_at": "2026-12-17T18:57:51+00:00",
+      "theme": "geopolitique",
+      "thumb": "https://i.ytimg.com/vi/rvw1B68vrXE/hqdefault.jpg",
+      "title": "Que veut cacher Trump ?"
+    },
+    {
+      "channel": "Monsieur Bidouille",
+      "duration_s": 1383,
+      "id": "97mEopPQvPs",
+      "lang": "fr",
+      "published_at": "2026-11-10T17:28:08+00:00",
+      "theme": "electronique",
+      "thumb": "https://i.ytimg.com/vi/97mEopPQvPs/hqdefault.jpg",
+      "title": "Pourquoi la NASA a foiré ses éoliennes ? 💨 – Monsieur Bidouille"
+    },
+    {
+      "channel": "Johnny Harris",
+      "duration_s": 2487,
+      "id": "20CgG5pUv9Q",
+      "lang": "en",
+      "published_at": "2026-11-07T13:00:20+00:00",
+      "theme": "geopolitique",
+      "thumb": "https://i.ytimg.com/vi/20CgG5pUv9Q/hqdefault.jpg",
+      "title": "How One River Built Egypt"
     }
   ],
   "warnings": [
     "Aucune vidéo récente pour le thème : IA",
+    "Aucune vidéo récente pour le thème : Ingénierie",
     "Aucune vidéo récente pour le thème : Projets",
     "Aucune vidéo récente pour le thème : Science"
   ]
