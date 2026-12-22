@@ -1,6 +1,6 @@
 {
-  "day": "2026-12-21",
-  "generated_at": "2026-12-21T10:57:13.688924+00:00",
+  "day": "2026-12-22",
+  "generated_at": "2026-12-22T10:33:19.882052+00:00",
   "theme_labels": {
     "chinois": "Chinois",
     "electronique": "Électronique",
@@ -12,60 +12,51 @@
   },
   "videos": [
     {
-      "channel": "ChinesePod",
-      "duration_s": 756,
-      "id": "V0SWCaX2hvM",
-      "lang": "en",
-      "published_at": "2026-12-21T08:00:07+00:00",
-      "theme": "chinois",
-      "thumb": "https://i.ytimg.com/vi/V0SWCaX2hvM/hqdefault.jpg",
-      "title": "Elementary | Where Are My Socks?"
-    },
-    {
-      "channel": "GreatScott!",
-      "duration_s": 906,
-      "id": "bDTyTQatyIY",
-      "lang": "en",
-      "published_at": "2026-12-20T15:52:00+00:00",
-      "theme": "electronique",
-      "thumb": "https://i.ytimg.com/vi/bDTyTQatyIY/hqdefault.jpg",
-      "title": "I tried finding Hidden Gems on AliExpress AGAIN! (Part 22)"
-    },
-    {
       "channel": "HugoDécrypte - Actus du jour",
-      "duration_s": 887,
-      "id": "rvw1B68vrXE",
+      "duration_s": 767,
+      "id": "qzG1vQ2G8dQ",
       "lang": "fr",
-      "published_at": "2026-12-17T18:57:51+00:00",
+      "published_at": "2026-12-21T19:01:36+00:00",
       "theme": "geopolitique",
-      "thumb": "https://i.ytimg.com/vi/rvw1B68vrXE/hqdefault.jpg",
-      "title": "Que veut cacher Trump ?"
+      "thumb": "https://i.ytimg.com/vi/qzG1vQ2G8dQ/hqdefault.jpg",
+      "title": "L’Europe bientôt bouleversée, voici pourquoi"
     },
     {
-      "channel": "Monsieur Bidouille",
-      "duration_s": 1383,
-      "id": "97mEopPQvPs",
+      "channel": "e-penser 2.0",
+      "duration_s": 13662,
+      "id": "n8pttl4WmJo",
       "lang": "fr",
-      "published_at": "2026-11-10T17:28:08+00:00",
-      "theme": "electronique",
-      "thumb": "https://i.ytimg.com/vi/97mEopPQvPs/hqdefault.jpg",
-      "title": "Pourquoi la NASA a foiré ses éoliennes ? 💨 – Monsieur Bidouille"
+      "published_at": "2026-12-21T17:00:29+00:00",
+      "theme": "science",
+      "thumb": "https://i.ytimg.com/vi/n8pttl4WmJo/hqdefault.jpg",
+      "title": "Star Wars 8 est-il un grand film ? (oui)"
     },
     {
-      "channel": "Johnny Harris",
-      "duration_s": 2487,
-      "id": "20CgG5pUv9Q",
+      "channel": "ChinesePod",
+      "duration_s": 815,
+      "id": "eFCHNTDoxk4",
       "lang": "en",
-      "published_at": "2026-11-07T13:00:20+00:00",
-      "theme": "geopolitique",
-      "thumb": "https://i.ytimg.com/vi/20CgG5pUv9Q/hqdefault.jpg",
-      "title": "How One River Built Egypt"
+      "published_at": "2026-12-21T08:00:30+00:00",
+      "theme": "chinois",
+      "thumb": "https://i.ytimg.com/vi/eFCHNTDoxk4/hqdefault.jpg",
+      "title": "Upper-intermediate | Visit to a Temple (Part 1)"
+    },
+    {
+      "channel": "ChinesePod",
+      "duration_s": 993,
+      "id": "QlHBQxtdIA4",
+      "lang": "en",
+      "published_at": "2026-12-16T08:00:32+00:00",
+      "theme": "chinois",
+      "thumb": "https://i.ytimg.com/vi/QlHBQxtdIA4/hqdefault.jpg",
+      "title": "Upper-intermediate | Going to an International School"
     }
   ],
   "warnings": [
+    "Aucune vidéo récente pour le thème : Électronique",
     "Aucune vidéo récente pour le thème : IA",
     "Aucune vidéo récente pour le thème : Ingénierie",
     "Aucune vidéo récente pour le thème : Projets",
-    "Aucune vidéo récente pour le thème : Science"
+    "Seulement 4 vidéo(s) disponible(s) aujourd'hui"
   ]
 }
