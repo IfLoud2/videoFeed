@@ -1,6 +1,6 @@
 {
-  "day": "2026-12-23",
-  "generated_at": "2026-12-23T10:33:16.284309+00:00",
+  "day": "2026-12-24",
+  "generated_at": "2026-12-24T10:44:25.228359+00:00",
   "theme_labels": {
     "chinois": "Chinois",
     "electronique": "Électronique",
@@ -12,51 +12,23 @@
   },
   "videos": [
     {
-      "channel": "Computerphile",
-      "duration_s": 1185,
-      "id": "EDdq_dva6Mo",
-      "lang": "en",
-      "published_at": "2026-12-22T14:00:38+00:00",
-      "theme": "ia",
-      "thumb": "https://i.ytimg.com/vi/EDdq_dva6Mo/hqdefault.jpg",
-      "title": "Compare and Swap Operation - Computerphile"
-    },
-    {
-      "channel": "ChinesePod",
-      "duration_s": 1021,
-      "id": "p-1jeHYCr9s",
-      "lang": "en",
-      "published_at": "2026-12-23T08:00:05+00:00",
-      "theme": "chinois",
-      "thumb": "https://i.ytimg.com/vi/p-1jeHYCr9s/hqdefault.jpg",
-      "title": "Intermediate | Matchmaking in the Park"
-    },
-    {
       "channel": "HugoDécrypte - Actus du jour",
-      "duration_s": 796,
-      "id": "guczDCEKed0",
+      "duration_s": 644,
+      "id": "MEA7Ll8v2WY",
       "lang": "fr",
-      "published_at": "2026-12-22T19:09:19+00:00",
+      "published_at": "2026-12-23T21:00:07+00:00",
       "theme": "geopolitique",
-      "thumb": "https://i.ytimg.com/vi/guczDCEKed0/hqdefault.jpg",
-      "title": "La guerre est déclarée entre les USA et la Chine sur l’IA"
-    },
-    {
-      "channel": "ChinesePod",
-      "duration_s": 827,
-      "id": "CQRUsF0sXz0",
-      "lang": "en",
-      "published_at": "2026-12-23T08:00:18+00:00",
-      "theme": "chinois",
-      "thumb": "https://i.ytimg.com/vi/CQRUsF0sXz0/hqdefault.jpg",
-      "title": "Elementary | What Toy Do You Want?"
+      "thumb": "https://i.ytimg.com/vi/MEA7Ll8v2WY/hqdefault.jpg",
+      "title": "Gardez des billets chez vous, alerte l’Europe"
     }
   ],
   "warnings": [
+    "Aucune vidéo récente pour le thème : Chinois",
     "Aucune vidéo récente pour le thème : Électronique",
+    "Aucune vidéo récente pour le thème : IA",
     "Aucune vidéo récente pour le thème : Ingénierie",
     "Aucune vidéo récente pour le thème : Projets",
     "Aucune vidéo récente pour le thème : Science",
-    "Seulement 4 vidéo(s) disponible(s) aujourd'hui"
+    "Seulement 1 vidéo(s) disponible(s) aujourd'hui"
   ]
 }
