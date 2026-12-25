@@ -1,6 +1,6 @@
 {
-  "day": "2026-12-24",
-  "generated_at": "2026-12-24T10:44:25.228359+00:00",
+  "day": "2026-12-25",
+  "generated_at": "2026-12-25T10:53:03.820809+00:00",
   "theme_labels": {
     "chinois": "Chinois",
     "electronique": "Électronique",
@@ -12,23 +12,42 @@
   },
   "videos": [
     {
+      "channel": "ChinesePod",
+      "duration_s": 861,
+      "id": "FVVtipU2aGo",
+      "lang": "en",
+      "published_at": "2026-12-25T08:00:28+00:00",
+      "theme": "chinois",
+      "thumb": "https://i.ytimg.com/vi/FVVtipU2aGo/hqdefault.jpg",
+      "title": "Elementary | A Joke about Noodles"
+    },
+    {
       "channel": "HugoDécrypte - Actus du jour",
-      "duration_s": 644,
-      "id": "MEA7Ll8v2WY",
+      "duration_s": 729,
+      "id": "0uOO8x5tpnw",
       "lang": "fr",
-      "published_at": "2026-12-23T21:00:07+00:00",
+      "published_at": "2026-12-24T18:42:09+00:00",
       "theme": "geopolitique",
-      "thumb": "https://i.ytimg.com/vi/MEA7Ll8v2WY/hqdefault.jpg",
-      "title": "Gardez des billets chez vous, alerte l’Europe"
+      "thumb": "https://i.ytimg.com/vi/0uOO8x5tpnw/hqdefault.jpg",
+      "title": "Les dates de la présidentielle viennent de changer, les conséquences sont nombreuses"
+    },
+    {
+      "channel": "ChinesePod",
+      "duration_s": 746,
+      "id": "4AmyBhIgHsU",
+      "lang": "en",
+      "published_at": "2026-12-25T08:00:29+00:00",
+      "theme": "chinois",
+      "thumb": "https://i.ytimg.com/vi/4AmyBhIgHsU/hqdefault.jpg",
+      "title": "Upper-intermediate | Visit to a Temple (Part 2)"
     }
   ],
   "warnings": [
-    "Aucune vidéo récente pour le thème : Chinois",
     "Aucune vidéo récente pour le thème : Électronique",
     "Aucune vidéo récente pour le thème : IA",
     "Aucune vidéo récente pour le thème : Ingénierie",
     "Aucune vidéo récente pour le thème : Projets",
     "Aucune vidéo récente pour le thème : Science",
-    "Seulement 1 vidéo(s) disponible(s) aujourd'hui"
+    "Seulement 3 vidéo(s) disponible(s) aujourd'hui"
   ]
 }
