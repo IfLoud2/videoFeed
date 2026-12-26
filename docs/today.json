@@ -1,6 +1,6 @@
 {
-  "day": "2026-12-25",
-  "generated_at": "2026-12-25T10:53:03.820809+00:00",
+  "day": "2026-12-26",
+  "generated_at": "2026-12-26T10:24:22.047643+00:00",
   "theme_labels": {
     "chinois": "Chinois",
     "electronique": "Électronique",
@@ -12,42 +12,50 @@
   },
   "videos": [
     {
-      "channel": "ChinesePod",
-      "duration_s": 861,
-      "id": "FVVtipU2aGo",
+      "channel": "CaspianReport",
+      "duration_s": 894,
+      "id": "JSLF-tfypsc",
       "lang": "en",
-      "published_at": "2026-12-25T08:00:28+00:00",
-      "theme": "chinois",
-      "thumb": "https://i.ytimg.com/vi/FVVtipU2aGo/hqdefault.jpg",
-      "title": "Elementary | A Joke about Noodles"
-    },
-    {
-      "channel": "HugoDécrypte - Actus du jour",
-      "duration_s": 729,
-      "id": "0uOO8x5tpnw",
-      "lang": "fr",
-      "published_at": "2026-12-24T18:42:09+00:00",
+      "published_at": "2026-12-25T15:56:04+00:00",
       "theme": "geopolitique",
-      "thumb": "https://i.ytimg.com/vi/0uOO8x5tpnw/hqdefault.jpg",
-      "title": "Les dates de la présidentielle viennent de changer, les conséquences sont nombreuses"
+      "thumb": "https://i.ytimg.com/vi/JSLF-tfypsc/hqdefault.jpg",
+      "title": "Why Xi Jinping keeps purging China’s generals"
     },
     {
-      "channel": "ChinesePod",
-      "duration_s": 746,
-      "id": "4AmyBhIgHsU",
+      "channel": "Mark Rober",
+      "duration_s": 549,
+      "id": "Vd0ZKnoib7A",
       "lang": "en",
-      "published_at": "2026-12-25T08:00:29+00:00",
-      "theme": "chinois",
-      "thumb": "https://i.ytimg.com/vi/4AmyBhIgHsU/hqdefault.jpg",
-      "title": "Upper-intermediate | Visit to a Temple (Part 2)"
+      "published_at": "2026-12-25T14:00:01+00:00",
+      "theme": "maker",
+      "thumb": "https://i.ytimg.com/vi/Vd0ZKnoib7A/hqdefault.jpg",
+      "title": "I Finally Have My Dream Job"
+    },
+    {
+      "channel": "EEVblog",
+      "duration_s": 830,
+      "id": "uS1l_ewVI3Y",
+      "lang": "en",
+      "published_at": "2026-12-25T22:03:46+00:00",
+      "theme": "electronique",
+      "thumb": "https://i.ytimg.com/vi/uS1l_ewVI3Y/hqdefault.jpg",
+      "title": "EEVblog 1793 - A Very Merry Dumpster Sony Xmas"
+    },
+    {
+      "channel": "Technology Connections",
+      "duration_s": 3144,
+      "id": "XhxgnM3QQVk",
+      "lang": "en",
+      "published_at": "2026-12-25T15:19:46+00:00",
+      "theme": "ingenierie",
+      "thumb": "https://i.ytimg.com/vi/XhxgnM3QQVk/hqdefault.jpg",
+      "title": "Batteries are really good now"
     }
   ],
   "warnings": [
-    "Aucune vidéo récente pour le thème : Électronique",
+    "Aucune vidéo récente pour le thème : Chinois",
     "Aucune vidéo récente pour le thème : IA",
-    "Aucune vidéo récente pour le thème : Ingénierie",
-    "Aucune vidéo récente pour le thème : Projets",
     "Aucune vidéo récente pour le thème : Science",
-    "Seulement 3 vidéo(s) disponible(s) aujourd'hui"
+    "Seulement 4 vidéo(s) disponible(s) aujourd'hui"
   ]
 }
