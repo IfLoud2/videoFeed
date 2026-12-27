@@ -1,6 +1,6 @@
 {
-  "day": "2026-12-26",
-  "generated_at": "2026-12-26T10:24:22.047643+00:00",
+  "day": "2026-12-27",
+  "generated_at": "2026-12-27T10:33:56.068551+00:00",
   "theme_labels": {
     "chinois": "Chinois",
     "electronique": "Électronique",
@@ -12,50 +12,23 @@
   },
   "videos": [
     {
-      "channel": "CaspianReport",
-      "duration_s": 894,
-      "id": "JSLF-tfypsc",
-      "lang": "en",
-      "published_at": "2026-12-25T15:56:04+00:00",
+      "channel": "HugoDécrypte - Actus du jour",
+      "duration_s": 680,
+      "id": "pnLJDe3aBUY",
+      "lang": "fr",
+      "published_at": "2026-12-26T17:21:21+00:00",
       "theme": "geopolitique",
-      "thumb": "https://i.ytimg.com/vi/JSLF-tfypsc/hqdefault.jpg",
-      "title": "Why Xi Jinping keeps purging China’s generals"
-    },
-    {
-      "channel": "Mark Rober",
-      "duration_s": 549,
-      "id": "Vd0ZKnoib7A",
-      "lang": "en",
-      "published_at": "2026-12-25T14:00:01+00:00",
-      "theme": "maker",
-      "thumb": "https://i.ytimg.com/vi/Vd0ZKnoib7A/hqdefault.jpg",
-      "title": "I Finally Have My Dream Job"
-    },
-    {
-      "channel": "EEVblog",
-      "duration_s": 830,
-      "id": "uS1l_ewVI3Y",
-      "lang": "en",
-      "published_at": "2026-12-25T22:03:46+00:00",
-      "theme": "electronique",
-      "thumb": "https://i.ytimg.com/vi/uS1l_ewVI3Y/hqdefault.jpg",
-      "title": "EEVblog 1793 - A Very Merry Dumpster Sony Xmas"
-    },
-    {
-      "channel": "Technology Connections",
-      "duration_s": 3144,
-      "id": "XhxgnM3QQVk",
-      "lang": "en",
-      "published_at": "2026-12-25T15:19:46+00:00",
-      "theme": "ingenierie",
-      "thumb": "https://i.ytimg.com/vi/XhxgnM3QQVk/hqdefault.jpg",
-      "title": "Batteries are really good now"
+      "thumb": "https://i.ytimg.com/vi/pnLJDe3aBUY/hqdefault.jpg",
+      "title": "Si vous avez utilisé l’IA en 2026, vous n’êtes pas prêts pour 2027"
     }
   ],
   "warnings": [
     "Aucune vidéo récente pour le thème : Chinois",
+    "Aucune vidéo récente pour le thème : Électronique",
     "Aucune vidéo récente pour le thème : IA",
+    "Aucune vidéo récente pour le thème : Ingénierie",
+    "Aucune vidéo récente pour le thème : Projets",
     "Aucune vidéo récente pour le thème : Science",
-    "Seulement 4 vidéo(s) disponible(s) aujourd'hui"
+    "Seulement 1 vidéo(s) disponible(s) aujourd'hui"
   ]
 }
