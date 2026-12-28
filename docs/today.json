@@ -1,6 +1,6 @@
 {
-  "day": "2026-12-27",
-  "generated_at": "2026-12-27T10:33:56.068551+00:00",
+  "day": "2026-12-28",
+  "generated_at": "2026-12-28T11:59:04.193084+00:00",
   "theme_labels": {
     "chinois": "Chinois",
     "electronique": "Électronique",
@@ -12,23 +12,33 @@
   },
   "videos": [
     {
-      "channel": "HugoDécrypte - Actus du jour",
-      "duration_s": 680,
-      "id": "pnLJDe3aBUY",
-      "lang": "fr",
-      "published_at": "2026-12-26T17:21:21+00:00",
-      "theme": "geopolitique",
-      "thumb": "https://i.ytimg.com/vi/pnLJDe3aBUY/hqdefault.jpg",
-      "title": "Si vous avez utilisé l’IA en 2026, vous n’êtes pas prêts pour 2027"
+      "channel": "ChinesePod",
+      "duration_s": 1084,
+      "id": "JrbPJcBSl54",
+      "lang": "en",
+      "published_at": "2026-12-28T08:00:00+00:00",
+      "theme": "chinois",
+      "thumb": "https://i.ytimg.com/vi/JrbPJcBSl54/hqdefault.jpg",
+      "title": "Elementary | Movie Theater Jabbering"
+    },
+    {
+      "channel": "ChinesePod",
+      "duration_s": 690,
+      "id": "HAvPJmBtwEA",
+      "lang": "en",
+      "published_at": "2026-12-28T08:00:08+00:00",
+      "theme": "chinois",
+      "thumb": "https://i.ytimg.com/vi/HAvPJmBtwEA/hqdefault.jpg",
+      "title": "Intermediate | Taking the Plunge into Intermediate"
     }
   ],
   "warnings": [
-    "Aucune vidéo récente pour le thème : Chinois",
     "Aucune vidéo récente pour le thème : Électronique",
+    "Aucune vidéo récente pour le thème : Géopolitique",
     "Aucune vidéo récente pour le thème : IA",
     "Aucune vidéo récente pour le thème : Ingénierie",
     "Aucune vidéo récente pour le thème : Projets",
     "Aucune vidéo récente pour le thème : Science",
-    "Seulement 1 vidéo(s) disponible(s) aujourd'hui"
+    "Seulement 2 vidéo(s) disponible(s) aujourd'hui"
   ]
 }
