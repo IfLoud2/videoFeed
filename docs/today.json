@@ -1,6 +1,6 @@
 {
-  "day": "2026-12-29",
-  "generated_at": "2026-12-29T11:23:41.830428+00:00",
+  "day": "2026-12-30",
+  "generated_at": "2026-12-30T10:58:58.196404+00:00",
   "theme_labels": {
     "chinois": "Chinois",
     "electronique": "Électronique",
@@ -12,23 +12,60 @@
   },
   "videos": [
     {
-      "channel": "HugoDécrypte - Actus du jour",
-      "duration_s": 1007,
-      "id": "XmM4Nm4rdKc",
-      "lang": "fr",
-      "published_at": "2026-12-28T19:17:09+00:00",
+      "channel": "Computerphile",
+      "duration_s": 669,
+      "id": "3ENWTiXvEiI",
+      "lang": "en",
+      "published_at": "2026-12-29T14:00:18+00:00",
+      "theme": "ia",
+      "thumb": "https://i.ytimg.com/vi/3ENWTiXvEiI/hqdefault.jpg",
+      "title": "Music to Code by? (Soundcheck Question 2026) - Computerphile"
+    },
+    {
+      "channel": "Wendover Productions",
+      "duration_s": 1286,
+      "id": "CuWzr9_h_6E",
+      "lang": "en",
+      "published_at": "2026-12-29T16:00:22+00:00",
       "theme": "geopolitique",
-      "thumb": "https://i.ytimg.com/vi/XmM4Nm4rdKc/hqdefault.jpg",
-      "title": "Trump vient d’attaquer Cuba, qui répond"
+      "thumb": "https://i.ytimg.com/vi/CuWzr9_h_6E/hqdefault.jpg",
+      "title": "The World’s New Longest Flight"
+    },
+    {
+      "channel": "ChinesePod",
+      "duration_s": 1021,
+      "id": "WWdv-Aj3n4k",
+      "lang": "en",
+      "published_at": "2026-12-30T08:00:18+00:00",
+      "theme": "chinois",
+      "thumb": "https://i.ytimg.com/vi/WWdv-Aj3n4k/hqdefault.jpg",
+      "title": "Elementary | Important Visitor"
+    },
+    {
+      "channel": "HugoDécrypte - Actus du jour",
+      "duration_s": 850,
+      "id": "AsaeKkGpdB8",
+      "lang": "fr",
+      "published_at": "2026-12-29T19:00:16+00:00",
+      "theme": "geopolitique",
+      "thumb": "https://i.ytimg.com/vi/AsaeKkGpdB8/hqdefault.jpg",
+      "title": "Après Cuba, voici ce que prévoit Donald Trump"
+    },
+    {
+      "channel": "ChinesePod",
+      "duration_s": 857,
+      "id": "LbVgobW-Le8",
+      "lang": "en",
+      "published_at": "2026-12-30T08:00:06+00:00",
+      "theme": "chinois",
+      "thumb": "https://i.ytimg.com/vi/LbVgobW-Le8/hqdefault.jpg",
+      "title": "Upper-intermediate | Cell Phone Blackmail"
     }
   ],
   "warnings": [
-    "Aucune vidéo récente pour le thème : Chinois",
     "Aucune vidéo récente pour le thème : Électronique",
-    "Aucune vidéo récente pour le thème : IA",
     "Aucune vidéo récente pour le thème : Ingénierie",
     "Aucune vidéo récente pour le thème : Projets",
-    "Aucune vidéo récente pour le thème : Science",
-    "Seulement 1 vidéo(s) disponible(s) aujourd'hui"
+    "Aucune vidéo récente pour le thème : Science"
   ]
 }
