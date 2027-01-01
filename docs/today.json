@@ -1,6 +1,6 @@
 {
-  "day": "2026-12-31",
-  "generated_at": "2026-12-31T11:20:30.315530+00:00",
+  "day": "2027-01-01",
+  "generated_at": "2027-01-01T11:31:44.477406+00:00",
   "theme_labels": {
     "chinois": "Chinois",
     "electronique": "Électronique",
@@ -12,41 +12,42 @@
   },
   "videos": [
     {
-      "channel": "Veritasium",
-      "duration_s": 2483,
-      "id": "_lvztttSpS8",
+      "channel": "ChinesePod",
+      "duration_s": 1132,
+      "id": "Ge_uc2Eu27w",
       "lang": "en",
-      "published_at": "2026-12-31T02:23:14+00:00",
-      "theme": "science",
-      "thumb": "https://i.ytimg.com/vi/_lvztttSpS8/hqdefault.jpg",
-      "title": "The Deadliest Radiation Problem No One Knows About"
-    },
-    {
-      "channel": "EEVblog",
-      "duration_s": 1242,
-      "id": "4yEXrWGgl80",
-      "lang": "en",
-      "published_at": "2026-12-31T06:50:13+00:00",
-      "theme": "electronique",
-      "thumb": "https://i.ytimg.com/vi/4yEXrWGgl80/hqdefault.jpg",
-      "title": "eevBLAB 145 - The Monty Hall Problem EXPLAINED"
+      "published_at": "2027-01-01T08:00:01+00:00",
+      "theme": "chinois",
+      "thumb": "https://i.ytimg.com/vi/Ge_uc2Eu27w/hqdefault.jpg",
+      "title": "Intermediate | Visiting the Metropolitan Museum of Art"
     },
     {
       "channel": "HugoDécrypte - Actus du jour",
-      "duration_s": 597,
-      "id": "ROg9GubVutA",
+      "duration_s": 716,
+      "id": "aiQagmUB8-U",
       "lang": "fr",
-      "published_at": "2026-12-30T19:00:16+00:00",
+      "published_at": "2026-12-31T18:15:22+00:00",
       "theme": "geopolitique",
-      "thumb": "https://i.ytimg.com/vi/ROg9GubVutA/hqdefault.jpg",
-      "title": "L'IA a tout changé : les cyberattaques explosent"
+      "thumb": "https://i.ytimg.com/vi/aiQagmUB8-U/hqdefault.jpg",
+      "title": "La bonne nouvelle que vous n’avez pas vu venir."
+    },
+    {
+      "channel": "ChinesePod",
+      "duration_s": 781,
+      "id": "D6QDWkktolc",
+      "lang": "en",
+      "published_at": "2027-01-01T08:00:00+00:00",
+      "theme": "chinois",
+      "thumb": "https://i.ytimg.com/vi/D6QDWkktolc/hqdefault.jpg",
+      "title": "Elementary | Your New Year's Resolutions"
     }
   ],
   "warnings": [
-    "Aucune vidéo récente pour le thème : Chinois",
+    "Aucune vidéo récente pour le thème : Électronique",
     "Aucune vidéo récente pour le thème : IA",
     "Aucune vidéo récente pour le thème : Ingénierie",
     "Aucune vidéo récente pour le thème : Projets",
+    "Aucune vidéo récente pour le thème : Science",
     "Seulement 3 vidéo(s) disponible(s) aujourd'hui"
   ]
 }
