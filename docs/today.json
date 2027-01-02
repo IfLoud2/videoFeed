@@ -1,6 +1,6 @@
 {
-  "day": "2027-01-01",
-  "generated_at": "2027-01-01T11:31:44.477406+00:00",
+  "day": "2027-01-02",
+  "generated_at": "2027-01-02T10:38:58.064946+00:00",
   "theme_labels": {
     "chinois": "Chinois",
     "electronique": "Électronique",
@@ -12,42 +12,23 @@
   },
   "videos": [
     {
-      "channel": "ChinesePod",
-      "duration_s": 1132,
-      "id": "Ge_uc2Eu27w",
-      "lang": "en",
-      "published_at": "2027-01-01T08:00:01+00:00",
-      "theme": "chinois",
-      "thumb": "https://i.ytimg.com/vi/Ge_uc2Eu27w/hqdefault.jpg",
-      "title": "Intermediate | Visiting the Metropolitan Museum of Art"
-    },
-    {
       "channel": "HugoDécrypte - Actus du jour",
-      "duration_s": 716,
-      "id": "aiQagmUB8-U",
+      "duration_s": 602,
+      "id": "pSwaJSDpNGg",
       "lang": "fr",
-      "published_at": "2026-12-31T18:15:22+00:00",
+      "published_at": "2027-01-01T11:32:52+00:00",
       "theme": "geopolitique",
-      "thumb": "https://i.ytimg.com/vi/aiQagmUB8-U/hqdefault.jpg",
-      "title": "La bonne nouvelle que vous n’avez pas vu venir."
-    },
-    {
-      "channel": "ChinesePod",
-      "duration_s": 781,
-      "id": "D6QDWkktolc",
-      "lang": "en",
-      "published_at": "2027-01-01T08:00:00+00:00",
-      "theme": "chinois",
-      "thumb": "https://i.ytimg.com/vi/D6QDWkktolc/hqdefault.jpg",
-      "title": "Elementary | Your New Year's Resolutions"
+      "thumb": "https://i.ytimg.com/vi/pSwaJSDpNGg/hqdefault.jpg",
+      "title": "Ce qui change pour vous depuis minuit"
     }
   ],
   "warnings": [
+    "Aucune vidéo récente pour le thème : Chinois",
     "Aucune vidéo récente pour le thème : Électronique",
     "Aucune vidéo récente pour le thème : IA",
     "Aucune vidéo récente pour le thème : Ingénierie",
     "Aucune vidéo récente pour le thème : Projets",
     "Aucune vidéo récente pour le thème : Science",
-    "Seulement 3 vidéo(s) disponible(s) aujourd'hui"
+    "Seulement 1 vidéo(s) disponible(s) aujourd'hui"
   ]
 }
